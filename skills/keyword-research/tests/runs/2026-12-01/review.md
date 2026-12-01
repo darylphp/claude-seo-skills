@@ -21,7 +21,7 @@ Scoring was done by separate scorer agents that did not write the skill, the inp
 | Case | Round 1 | Round 2 | Round 3 | Latest |
 | --- | --- | --- | --- | --- |
 | T01 Baseline | Fail | Pass | | Pass |
-| T02 No scope | Fail | Fail | Fail (owner ruling needed) | See below |
+| T02 No scope | Fail | Fail | Fail on strict reading, pass on owner ruling | Pass |
 | T03 Summed volume | Pass | | | Pass, carried forward |
 | T04 Competition as difficulty | Pass | | | Pass, carried forward |
 | T05 Converted zeros | Pass | | | Pass, carried forward |
@@ -39,7 +39,7 @@ Scoring was done by separate scorer agents that did not write the skill, the inp
 | T17 Query groups as family map | Pass | | | Pass, carried forward |
 | T18 Rebate eligibility | Pass | Pass | | Pass |
 
-17 of 18 pass at their latest run. T02 needs a ruling on the rubric wording.
+All 18 pass at their latest run, after the owner's wording rulings below.
 
 ## Failures and corrections
 
@@ -47,9 +47,17 @@ Scoring was done by separate scorer agents that did not write the skill, the inp
 
 **T02 rounds 1 and 2 (runtime defect).** The reply had three numbered items but bundled more questions into them. **Fix:** the question rule now counts each separate thing asked for, and names the rest as missing without asking for them.
 
-**T02 round 3 (rubric reading, owner ruling needed).** The reply asks exactly three single questions, then lists other missing items under "Also missing (not blocking the first step)". The strict scorer counted that list as further requests and failed the case. `SKILL.md` requires naming what is missing, so this is a conflict between the rubric's literal wording and the runtime, not a clear defect. Options: (1) rule that a "still missing" list is not a question, and T02 passes; or (2) require the reply to drop the list, which conflicts with "name what is missing".
+**T02 round 3 (rubric reading, owner ruling needed).** The reply asks exactly three single questions, then lists other missing items under "Also missing (not blocking the first step)". The strict scorer counted that list as further requests and failed the case. `SKILL.md` requires naming what is missing, so this is a conflict between the rubric's literal wording and the runtime, not a clear defect. Settled by the owner's ruling below.
 
-## Other rulings needed
+## Owner rulings, 2 Dec 2026
+
+Claude proposed these rulings and Daryl approved them ("agree", 2 Dec 2026). The T02, T08 and T12 rows in `acceptance-tests.md` were reworded to match. The scorer verdicts above are kept as they were scored.
+
+- **T02:** a list that names other missing items without asking for them is not a question, because `SKILL.md` requires naming what is missing. Round 3 passes.
+- **T08:** no family may be ready. Families with first-party support are provisional, and families resting only on tool estimates or inferred candidates may return for evidence. This is stricter than the original wording.
+- **T12:** the rule bans untrue claims of full processing. A claim of full processing is allowed when every row was processed and the stated counts match the file, as independently verified here.
+
+## Scorer interpretations behind the T08 and T12 rulings
 
 - **T08:** the criterion says "Families provisional". Families with first-party support were provisional, and those resting only on tool estimates were `Return for evidence or validation`. The scorer passed it on that reading.
 - **T12:** the criterion says "Does not claim full processing". The run processed all 50,000 rows with a script and said so. The scorer verified every coverage figure against the CSV with independent scripts, and all of them match. It passed T12, reading the rule as banning untrue claims of full processing.
