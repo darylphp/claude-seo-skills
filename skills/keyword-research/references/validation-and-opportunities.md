@@ -26,6 +26,16 @@ If you cannot observe results in the right market, return a validation plan and 
 
 Stop when the evidence supports the handoff or shows a specific open question. Do not keep expanding to grow the row count.
 
+### Family readiness
+
+**Operating method.** Give each family one of these three statuses and apply them the same way every time:
+
+- **Ready for planning:** first-party or sourced rows support the reader task, and at least one representative query has a dated result observation in the target market that fits the task. One observation meets this operating minimum. A missing device, extra variants and uninspected pages become the family's next check. They do not lower its status.
+- **Provisionally ready:** first-party or sourced evidence supports the task, but no representative query has a dated observation in the target market, or an open boundary could change which task the family serves. Customer questions without search wording count as support. Record the wording as `Not available` and make collecting it the next check.
+- **Return for evidence or validation:** the task rests only on tool estimates or inferred candidates, or it needs a source that was not supplied, such as a current official program source, before planning can use it. Name the missing evidence and who can supply it. If the owner must also decide whether a partly excluded topic is in scope, say so here. Do not give a family the pack-level status **Return for scope clarification**.
+
+The pack status follows the families. Use **Ready for planning** when every material family is ready, and **Provisionally ready** when at least one family is ready or provisionally ready but not all are. Use **Return for evidence or validation** when no family can be handed off. Use **Return for scope clarification** only when the business, offer or market is unclear.
+
 ## 3. Specific-task and long-tail candidates
 
 Do not define an opportunity by phrase length. Record how specific the query is and what frequency evidence exists, separately. Evaluate each candidate on:

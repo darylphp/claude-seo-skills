@@ -42,3 +42,7 @@ Checked 13 November 2026.
 - Package checks passed for frontmatter, description length (under 200 characters), runtime folder name, local links, source IDs, section order in both example outputs, ZIP layout and punctuation.
 - Platform notes were checked against Anthropic's published documentation on 13 November 2026.
 - Not yet run: the behaviour cases above in a fresh context, and installation in the Claude app or Claude Code. Treat v0.1.0 as a review copy until those results are recorded here.
+
+## Direct-file run record, 1 to 2 December 2026
+
+All 18 behaviour cases ran in fresh contexts from the runtime files, and separate agents scored them against this rubric, unchanged. 17 pass at their latest run. T02 needs an owner ruling on whether a "still missing" list counts as questions. The runtime gained family readiness rules and a stricter question rule; see [the run review](runs/2026-12-01/review.md). Installation in the Claude app and Claude Code is still untested. Treat v0.1.0 as a review copy until that is recorded.

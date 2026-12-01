@@ -11,7 +11,7 @@ Build a defensible view of what people search for, the task behind their wording
 
 Read [scope and modes](references/scope-and-modes.md). Turn the request into a research question and choose one mode. Confirm the business and its real offers, the audience and task under investigation, the country, region and language, the business goal, what is in and out of scope, and which sources are available.
 
-Treat client keywords as seeds, not targets. Reuse what the user has already supplied. Ask at most three focused questions per attempt, and only when the answer would change the scope. If the business, offer or market stays unclear, return **Return for scope clarification** and name what is missing.
+Treat client keywords as seeds, not targets. Reuse what the user has already supplied. Ask at most three focused questions per attempt, and only when the answer would change the scope. Count every separate thing you ask for as one question: country and language are two. If more than three things are missing, ask the three that would change the scope most and name the rest as missing without asking for them. If the business, offer or market stays unclear, return **Return for scope clarification** and name what is missing.
 
 ## 2. Label every source and metric
 
@@ -37,6 +37,6 @@ Use the 9 sections of the [output template](references/output-template.md) in or
 - **Return for scope clarification**
 - **Return for evidence or validation**
 
-Readiness describes the research, not ranking potential. One weak family does not block well-supported ones: name the affected family and its next check. Print `Page and URL decisions: Deferred to planning` on its own line in section 1.
+Readiness describes the research, not ranking potential. Set each family's status and the pack status with the family readiness rules in [validation and opportunities](references/validation-and-opportunities.md). One weak family does not block well-supported ones: name the affected family and its next check. Print `Page and URL decisions: Deferred to planning` on its own line in section 1.
 
 Before returning, check: every row and family traces to its sources; metrics keep provider, settings and date; missing values are not zeros; close variants are not summed into a precise total; tool estimates, first-party data, public observations and model suggestions stay distinct; result claims have dated observations or are marked unvalidated; exclusions have reasons; no URLs, slugs, briefs, density targets or ranking promises; no em dashes. Keep the narrative at family level and put raw rows in a referenced table. Google guidance and its check dates are in the [source register](references/source-register.md).
