@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- A section's share of a loss is no longer reported as an explanation's share, and a defect's start date needs before-and-after evidence (`references/evidence-and-measurement.md`).
+- The report never moves an action to Approved; existing authorisation is recorded in the approval column. A check the user supplies can verify only the URLs it covers (`references/priorities-and-actions.md`).
+- Closure questions get all three options from Google's guidance, in order (`references/technical-checks.md`).
+- Question rule: count each separate thing asked for (`SKILL.md`).
+- Recorded direct-file runs of all 22 behaviour cases (2 to 3 Dec 2026).
+
 ## v0.1.0
 
 Unreleased first draft, 27 Nov 2026:

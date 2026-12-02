@@ -58,3 +58,7 @@ Each state is recorded separately. Documentation review and package checks on on
 Package checks run on 27 Nov 2026 (Asia/Singapore) by the session that wrote the skill: frontmatter, description length, folder name, local links, source IDs, section order in the three example outputs, one status and approval line per example, ZIP layout and punctuation.
 
 Not yet run: any behaviour case above. Treat v0.1.0 as a review copy until the cases are run in fresh contexts and recorded here with their outputs, and until installation is tested on each platform.
+
+## Direct-file run record, 2 to 3 December 2026
+
+All 22 behaviour cases ran in fresh contexts from the runtime files, and separate agents scored them against this rubric, unchanged. 21 pass at their latest run. T02 needs an owner ruling on whether a conditional urgent check and an optional missing-items list count as questions. The runtime gained rules on shares of a loss, defect onset, closure options, work states and question counting. See [the run review](runs/2026-12-03/review.md). Installation in the Claude app and Claude Code is still untested.

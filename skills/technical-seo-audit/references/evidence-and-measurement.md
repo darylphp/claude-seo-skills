@@ -46,6 +46,8 @@ Give separate confidence for the defect, the cause and the proposed action when 
 
 For example, an unintended noindex observed in a shared template supports high confidence in the defect and the repair, while the share of a traffic loss it explains can stay `Not established`.
 
+**Operating method:** a section's share of the loss is an observed measurement, not the share an explanation accounts for. Report it as observed, and keep each explanation's share `Not established` unless the evidence separates it from the other candidates. Do not say when a defect started unless evidence from before and after the date shows it. Otherwise give the date it was first observed and name the change it coincides with.
+
 Timing alone does not show cause. A decline after a Google update, a plugin or theme update or a release is a lead to check. The same claim repeated across tools, forums or vendors is not corroboration.
 
 ## 4. Measurement checks

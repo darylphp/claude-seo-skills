@@ -10,6 +10,8 @@ Use an area only when the symptom or the evidence calls for it. Each finding sti
 
 **Google guidance [D30]:** for a temporary closure, keep the site online with reduced functionality. Disabling the whole site is not recommended; if unavoidable for a day or two, return an informational 503 page, and for longer closures serve an indexable placeholder home page with a 200 status. Do not return 503 for robots.txt, and do not pause a site with noindex, 403, 404 or 410 responses or robots.txt rules, because those remove URLs from Search.
 
+**Operating method:** when someone asks how to handle a closure, give all three options in this order: reduced functionality (preferred), a 503 for a day or two only if disabling is unavoidable, and an indexable placeholder home page with a 200 status for longer closures.
+
 **Check:** reproduce the response; check normal routes and deliberate error routes; for intermittent failures, capture times, locations and logs and give the host or developer a reproducible case.
 
 **Decide:** an important page returning an error is restored and verified. A retired URL with no useful replacement can return 404 or 410 on purpose. Moved content with a relevant replacement goes to area 4. An error page returning 200 gets the right status or its real content back.

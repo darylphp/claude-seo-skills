@@ -58,6 +58,8 @@ For each action, record:
 
 A CMS save is not production. A validation pass is not reprocessing, and reprocessing is not an outcome. Not every action needs every state.
 
+**Operating method:** the report does not move an action to Approved. Record any existing authorisation, such as a maintenance agreement, in the approval column, and keep the work state `Proposed` until the owner or implementer confirms it. A check result the user supplies, such as a live test reported in a note, can support `Implemented` and `Technically verified` for the URLs it covers. Label it Supplied with its date. It verifies nothing beyond those URLs.
+
 **Google guidance [D04, D05]:** requesting indexing is optional, does not guarantee indexing and has a daily limit. Validating a fix in the Page indexing report rechecks the known affected URLs, typically within about two weeks, and is not required for Google to update its records.
 
 ## 6. Stop, defer or escalate when
