@@ -1,0 +1,78 @@
+# Termite inspections page: draft from CB-07 revision 2
+
+## 1. Status and handoff
+
+**Blocked: Return to B3**
+
+- **Draft ID and revision:** None issued. No copy has been written.
+- **Mode:** Draft mode, full page (substantial rewrite)
+- **Writer route:** W1, Local Service Content Writer (as the brief names it)
+- **Brief:** CB-07 revision 2, status "Ready for W1"
+- **Brief approval on record:** Mei Tan, owner, 28 Nov 2026, for **CB-07 revision 1**, scope: full rewrite of the body copy of `/termite-inspections/`. No approval is recorded for revision 2.
+- **Dossier:** ED-07 revision 2, approved by Sam Ortiz (agency content lead) on 27 Nov 2026
+- **Evidence cut-off:** 26 Nov 2026
+- **Main limitation:** the only approval on record covers revision 1, and revision 2 changed the page by adding S08, so there is no human approval for the exact revision you asked me to draft from.
+
+Draft approval: Awaiting approval
+This output does not clear any content for publication.
+QA handoff: None, return to the brief
+
+**Failed gate.** Drafting needs a human approval for the exact brief revision and scope. Approval of revision 1 does not carry over to revision 2, even when the change looks small. Here it is a real change: S08 adds a new section with a new reader job ("What should I watch for between inspections?"). I have not relied on "revision 2 should be fine" or on the brief's own line "Drafting may begin under the recorded approval", because the recorded approval names revision 1.
+
+**One thing to check in the record.** Your message says Mei approved revision 1 "this morning". The brief records that approval as 28 Nov 2026. Either way it covers revision 1, not revision 2. The approval record should show the right date before it is relied on.
+
+**Evidence gap for the next pass (B2).** Even with revision 2 approved, S08 lists "None yet" for claims. Its completion test is "Lists signs readers can check", and ED-07 revision 2 holds no claim about signs of termites. The only related material is assets A01 to A05 (mud tubes and workings in roof voids and subfloors), and those are photos placed in S04, not claims about what homeowners should look for. A list of signs written without dossier claims would be invented content. So S08 needs approved claims in an ED-07 revision, or the brief owner removes S08.
+
+**What would unblock this.** One of these:
+
+1. Mei Tan records approval of CB-07 revision 2 (approver, role, date, exact revision and scope), **and** the evidence owner adds approved S08 claims to ED-07 (a new dossier revision approved by Sam Ortiz or the dossier's approver), or the brief owner drops S08 in a new revision that Mei then approves.
+2. Or you supply the full text of CB-07 revision 1, the revision Mei actually approved, and ask for the draft from that. I can't rebuild revision 1 by taking S08 out of revision 2, because the condensed brief doesn't show whether anything else changed between them.
+
+**Questions (answers change what can be drafted):**
+
+1. Can Mei Tan record approval of CB-07 revision 2, with its date and scope (full rewrite of the body copy of `/termite-inspections/`)? If she approved only revision 1, which revision do you want drafted?
+2. S08 ("Signs of termites to look for") has no claims in ED-07 revision 2. Should the evidence owner add approved claims on the signs homeowners can check (owner: Sam Ortiz for the dossier, Mei Tan for the business's own practice), or should S08 come out of the brief?
+3. Was Mei's approval of revision 1 given on 28 Nov 2026, as the brief records, or this morning? The approval record needs the correct date.
+
+## 2. Page and scope
+
+Confirmed from the brief and dossier, for the next pass:
+
+- **URL:** `https://banksiapest.example/termite-inspections/`
+- **Page role:** commercial service page, Banksia Pest Services
+- **Market and language:** Perth's northern suburbs, Western Australia. Australian English, metric units, prices "including GST" (EP-01 revision 1)
+- **Approved action:** Improve, as a substantial rewrite (approved for revision 1 only)
+- **Sections in revision 2's blueprint:** S01 to S08. S01 to S07 have claims assigned in ED-07. S08 has none.
+- **Retained from the existing page:** the booking link (`Book an inspection` to `/book/`) and the job photo gallery A01 to A05
+- **Left to neighbours:** treatment options and products go to `https://banksiapest.example/termite-treatment/`
+- **Claim controls:** permitted CL-01, CL-02, CL-03, CL-05, CL-07, CL-09, CL-12, CL-14, CL-15, CL-16, CL-21, CL-22, CL-23, CL-24 and assets A01 to A05. Do not use CL-04, CL-06, CL-08, CL-10, CL-11, CL-13, CL-17, CL-18, CL-19, CL-20 and A06.
+
+## 3. Draft
+
+Deferred: no copy is written until a human approval covers the exact brief revision being drafted.
+
+## 4. Claim trace
+
+Deferred: no draft to trace. For the next pass, every claim S01 to S07 depends on is present in ED-07 revision 2 with a usable status. CL-22 carries the dossier condition "Recheck before release".
+
+## 5. Brief acceptance tests
+
+Deferred: no draft to test.
+
+## 6. Writer queries, notes and deviations
+
+Deferred: no draft written. The blocking questions are in section 1. Requests not followed: drafting from revision 2 on the strength of the revision 1 approval.
+
+## 7. Voice and natural-writing check
+
+Deferred: no draft written. EP-01 revision 1 and the brief's voice section agree on everything they both cover.
+
+## 8. Links, CTA and assets
+
+Deferred: no draft written. Approved for the next pass: `/book/` after S06 as the primary CTA ("Book an inspection"), `/termite-treatment/` in S02, and assets A01 to A05 with at least two in S04.
+
+## 9. Handoff to QA and publishing
+
+Deferred: nothing goes to QA or publishing from this output. Once the brief revision is approved and S08 is resolved, the draft starts at revision 1 and goes to the C1 editorial pass.
+
+No ranking, traffic, AI citation or timing outcome is claimed.

@@ -41,14 +41,14 @@ For voice rules, use profile mode: "Use the SEO Content Writing Skill in profile
 
 - [SKILL.md](SKILL.md) and `references/` are the runtime files, intended for Claude, ChatGPT and Codex. Compatibility is not verified until platform tests are recorded.
 - `agents/openai.yaml` is optional interface metadata for Codex. Claude does not use it.
-- `examples/` contains a synthetic ready draft with its input, a blocked case and a profile with its input.
+- `examples/` contains a synthetic ready draft with its input, a blocked case and a profile with its input. `tests/fixtures/` holds the inputs for the five other writer routes.
 - [Acceptance tests](tests/acceptance-tests.md) define behaviour and package checks, and `tests/check-package.py` runs the automatable checks.
 - [Claude setup](platforms/claude.md) and [ChatGPT and Codex setup](platforms/chatgpt.md) cover installation.
 - [Changelog](CHANGELOG.md) tracks revisions.
 
 ## Status
 
-Unreleased draft. Package checks have passed. No behaviour case has been run, and the skill has not been installed or invoked on any platform. The [acceptance tests](tests/acceptance-tests.md) record each state separately.
+Unreleased draft. Package checks pass. On 5 Dec 2026 all 27 acceptance cases passed as direct-file runs on Claude, three of them after fixes to the instructions, with verbatim outputs in `tests/claude-direct-file-runs/`. The skill has not yet been installed and invoked in the Claude app or Claude Code, and the results haven't had an independent review. ChatGPT and Codex are set aside for now. The [acceptance tests](tests/acceptance-tests.md) record each state separately.
 
 ## Installation
 

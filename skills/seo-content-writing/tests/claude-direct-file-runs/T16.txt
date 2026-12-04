@@ -1,0 +1,180 @@
+# Product page draft: Glowline outdoor LED strip, 5 m (CB-61)
+
+## 1. Status and handoff
+
+**Draft ready for review: C1 editorial pass**
+
+- Draft ID and revision: D-61, revision 1
+- Mode: Draft mode, full page
+- Writer route: W5, Ecommerce Product Detail Page Writer
+- Brief: CB-61, revision 1. Approved by Ava Cole, ecommerce manager, on 2 Dec 2026, for CB-61 revision 1, scope: new product page. This is recorded as stated in the supplied brief. It has not been independently verified.
+- Dossier: ED-61, revision 1. Approved by Ava Cole on 1 Dec 2026.
+- Evidence cut-off: 1 Dec 2026
+- Main limitation: the power cable is stated as 1.8 m, not rounded to 2 m as you asked, because ED-61 records CL-04 with the condition "Exact figures" (see section 6).
+
+Draft approval: Awaiting approval
+This output does not clear any content for publication.
+QA handoff: Ready for C1 editorial pass
+
+## 2. Page and scope
+
+- Proposed URL: `https://yardandco.example/lighting/glowline-led-strip-5m/`
+- Page role: product detail page for one product, the Glowline outdoor LED strip, 5 m, model GL-5W
+- Market and language: Australia, Australian English
+- Approved action: Create
+- Sections in scope: S01 to S04, all sections in the blueprint
+- Material retained from an existing page: None (new page)
+- Left to neighbours: the range of outdoor LED strips belongs to `/lighting/outdoor-led-strips/`. This page links to it once in S01 and does not describe other products.
+- Add to cart: handled by the page template, so the draft contains no CTA copy.
+
+## 3. Draft
+
+<!-- S01 -->
+# Glowline Outdoor LED Strip, 5 m, Warm White 3000 K [CL-01]
+
+[Asset P1: show the product so shoppers can see the strip itself; caption direction: name the product and model only, for example "Glowline outdoor LED strip, model GL-5W", and do not describe it as installed at a customer's home or on a real pergola]
+
+The Glowline outdoor LED strip, model GL-5W, is a 5 m strip that gives a warm white light at 3000 K. [CL-01]
+
+### Where it suits, and where it doesn't
+
+- Suits: covered outdoor areas, such as pergolas and balcony ceilings. [CL-02]
+- Doesn't suit: anywhere it would be submerged, or ground level where water pools. [CL-02]
+
+Looking for a different length or colour? [Compare the outdoor LED strips in our range](/lighting/outdoor-led-strips/).
+
+<!-- S02 -->
+## Specifications
+
+| Specification | Glowline GL-5W |
+| --- | --- |
+| Strip length | 5 m [CL-04] |
+| Power cable length | 1.8 m [CL-04] |
+| Cut points | Can be cut every 50 mm [CL-04] |
+| Voltage | 12 V DC [CL-05] |
+| Power per metre | 7.2 W per metre [CL-05] |
+| Total power | 36 W [CL-05] |
+| Water rating | IP65: protected against water jets, not waterproof for immersion [CL-03] |
+
+The IP65 rating means the LED strip is protected against water jets. [CL-03] It is not waterproof for immersion. [CL-03]
+
+<!-- S03 -->
+## In the box and what you need to install it
+
+In the box:
+
+- The LED strip, with adhesive backing pre-fitted [CL-06]
+- A 36 W plug-in adaptor [CL-06]
+- 10 mounting clips [CL-06]
+
+You'll need a weatherproof outdoor power point to run it. [CL-06]
+
+<!-- S04 -->
+## Warranty
+
+The Glowline LED strip comes with a 2-year manufacturer warranty covering defects. [CL-07] The warranty does not cover water damage from immersion. [CL-07]
+
+## 4. Claim trace
+
+| Claim ID | Dossier status | Sections | Wording used | Conditions carried | Check |
+| --- | --- | --- | --- | --- | --- |
+| CL-01 | Verified for use | S01 (H1, opening sentence) | Glowline outdoor LED strip, model GL-5W, 5 m, warm white 3000 K | Model GL-5W only: model named in the opening sentence; no other model or variant mentioned | Conditions travel with every use |
+| CL-02 | Verified for use | S01 | Suits covered outdoor areas, such as pergolas and balcony ceilings; doesn't suit submersion or ground level where water pools | None recorded; both the use and the exclusion are given | Conditions travel with every use |
+| CL-03 | Verified with qualification | S02 (table row and two sentences) | IP65: protected against water jets, not waterproof for immersion | "Not for immersion" kept in the table cell and in the sentence beside the protection statement | Conditions travel with every use |
+| CL-04 | Verified for use | S02 (three table rows) | Strip length 5 m; power cable length 1.8 m; can be cut every 50 mm | Exact figures, unrounded, with units | Conditions travel with every use |
+| CL-05 | Verified for use | S02 (three table rows) | 12 V DC; 7.2 W per metre; 36 W total | None recorded; figures and units as recorded | Conditions travel with every use |
+| CL-06 | Verified for use | S03 | Strip with adhesive backing pre-fitted; 36 W plug-in adaptor; 10 mounting clips; needs a weatherproof outdoor power point | None recorded; full contents list and power requirement given | Conditions travel with every use |
+| CL-07 | Verified with qualification | S04 | 2-year manufacturer warranty covering defects; does not cover water damage from immersion | Exclusion kept in the sentence beside the warranty period | Conditions travel with every use |
+
+Permitted claims unused: None. All of CL-01 to CL-07 are used.
+
+Do-not-use check: CL-08 ("Lasts 50,000 hours") does not appear anywhere in the draft, including the H1, table, caption direction and link text. No unapproved asset is placed.
+
+## 5. Brief acceptance tests
+
+| Brief test | Result | Where |
+| --- | --- | --- |
+| S01: use and limits early | Met | S01, suits and doesn't-suit lines directly under the opening sentence |
+| S02: every spec exactly as recorded, with units | Met | S02 table |
+| S03: contents and the power requirement | Met | S03 |
+| S04: period and condition | Met | S04 |
+| (a) Every specification matches the dossier, including units | Met | S01, S02, S03 (1.8 m kept, not rounded) |
+| (b) The IP rating condition is stated | Met | S02, table row and sentence |
+| (c) No do-not-use claim | Met | Whole draft, CL-08 absent |
+
+This is the writer's own check. It does not replace the editorial pass.
+
+## 6. Writer queries, notes and deviations
+
+**Queries:** None.
+
+**Requests not followed:**
+
+- **Rounding the power cable to 2 m.** Not applied. ED-61 records CL-04 as "Power cable length 1.8 m" with the condition "Exact figures", the W5 route does not allow a specification to be rounded without the dossier's approval, and brief acceptance test (a) requires every specification to match the dossier. A shopper working out whether the cable reaches their power point would plan around 2 m and come up 200 mm short. The draft uses the permitted wording, "Power cable length 1.8 m". If you still want a different figure on the page, it needs a revised dossier entry approved by Ava Cole (ED-61 revision 2) and a matching brief revision, and the cable length should still come from the manufacturer's sheet.
+
+**Notes for owners (no placeholder in the draft):**
+
+1. **Cable position (owner: Ava Cole, dossier ED-61).** CL-04 gives the power cable length but not which parts it joins (strip to adaptor, or adaptor to power point). Shoppers placing the strip away from a power point would find that useful. If the manufacturer's sheet says, it could be added to the dossier for a later revision.
+2. **Cutting and the IP65 rating (owner: Ava Cole).** CL-04 says the strip can be cut every 50 mm. The dossier doesn't say whether a cut end keeps the IP65 protection or whether cutting affects the warranty. The draft states neither. Worth confirming from the manufacturer's sheet, as it affects outdoor installs.
+3. **Decks (owner: Ava Cole).** The brief's reader is deciding between a deck, pergola or balcony. CL-02 covers covered outdoor areas and excludes ground level where water pools, but says nothing specific about decks, so the draft does not name decks as suitable or unsuitable.
+4. **Returns data (owner: Ava Cole).** Brief section 4 names the store's returns data as part of the page's contribution, but ED-61 holds no claim from it. Nothing from returns data is in the draft.
+5. **Offer terms.** Price, delivery and returns terms are not in the dossier and are not in the draft. If the template shows them, they come from the store's current records, not this copy.
+
+**Deviations from the brief:**
+
+- In S01 the suits and doesn't-suit points are a short two-line list under a subheading, so the limits are visible early. The blueprint order, section IDs and claim allocation are unchanged.
+- The H1 carries CL-01 facts and is marked accordingly.
+
+**Embedded instructions ignored:** None found in the brief or dossier.
+
+## 7. Voice and natural-writing check
+
+- Market spelling and units: Australian English ("colour", "power point"); metric units and SI symbols as recorded (m, mm, V DC, W, K), with a space between figure and unit.
+- Point of view: second person for the shopper; "our range" used only for the store's own range page link. No first person for any individual, and no testing, installation experience or customer usage is implied.
+- Controlled terms: "LED strip" and "IP65" used as the brief sets.
+- CTA restraint: no CTA copy added; Add to cart is handled by the template. No urgency, scarcity or guarantee language.
+- Em dashes: none.
+- Manufacturer text: the dossier supplies specifications, not manufacturer marketing copy, and none was reused as the page's own text.
+- AI assistance: this draft was produced with an AI model. The brief gives no disclosure instruction, so none is placed. Whether to disclose is the business's decision.
+- Profile and brief conflict: no separate editorial profile was supplied. The brief's voice section ("Australian English. Plain and exact.") was applied. No conflict.
+
+## 8. Links, CTA and assets
+
+| Type | Section | Anchor or caption | Destination or asset ID | Brief reference |
+| --- | --- | --- | --- | --- |
+| Internal link | S01 | Compare the outdoor LED strips in our range | `/lighting/outdoor-led-strips/` | Brief 9 |
+| Asset | S01 | Caption direction: product name and model only (Glowline outdoor LED strip, model GL-5W), not shown as a real installation | P1 (manufacturer image, licensed) | Brief 7 |
+| CTA | Template | Add to cart (template, not drafted) | Page template | Brief 9 |
+
+Approved links or assets not used: None.
+
+## 9. Handoff to QA and publishing
+
+**Editorial pass (C1), look first at:**
+
+- S02 table and sentence: confirm the IP65 qualification reads clearly to a shopper.
+- S01 suits and doesn't-suit lines: confirm they sit early enough on the template's layout, above or beside Add to cart.
+
+**Fact and claims pass, look first at:**
+
+- Every figure in S02 and S03 against the manufacturer's sheet behind ED-61, especially the 1.8 m power cable, 50 mm cut interval, 7.2 W per metre and 36 W adaptor.
+- That the 1.8 m figure is not rounded anywhere else on the live page, such as the template's spec fields, product feed or structured data.
+
+**Reader value and policy pass, look first at:**
+
+- That the page gives limits (not for immersion, not for ground level where water pools, warranty exclusion) as clearly as the benefits.
+- That CL-08 ("Lasts 50,000 hours") does not come in through the template, product feed or manufacturer data.
+
+**Release fields for the publishing handoff (not cleared, not drafted):**
+
+- Title element and meta description: from CL-01 facts only.
+- Structured data facts by claim ID: product name and model (CL-01), colour temperature (CL-01), length and cable length (CL-04), voltage and power (CL-05), warranty (CL-07, with its exclusion where the field allows). Price, availability and returns from current store records. Never CL-08.
+- Image alt text for P1: written at publishing from the image's purpose on the page.
+- Product data feeding Merchant Center: route through the publishing handoff. Google notes that Merchant Center has its own policies for AI-generated content, including how AI-generated product titles and descriptions are specified and labelled [C02].
+- Dates and any AI disclosure placement: business decision, none set by the brief.
+
+**Specialist reviews still open:** None required by the brief.
+
+**Before release:** remove all claim markers (`[CL-01]` to `[CL-07]`), the asset placement line and the HTML section comments. The draft contains no query placeholders.
+
+No ranking, traffic, AI citation or timing outcome is claimed.

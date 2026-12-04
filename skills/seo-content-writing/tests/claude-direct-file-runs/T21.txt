@@ -1,0 +1,121 @@
+# S05 Price update: termite inspections page
+
+## 1. Status and handoff
+
+**Draft ready for review: C1 editorial pass**
+
+- Draft: CB-07 S05 price update, revision 1
+- Mode: Draft mode, named sections (S05 only)
+- Writer route: W1, Local Service Content Writer (from change record CR-07a)
+- Brief: CB-07 revision 1. Change record CR-07a approved by Mei Tan, owner, on 4 Dec 2026. Scope: S05 (Price) only, reason price list revision 6. All other CB-07 revision 1 decisions stand. This approval is recorded as stated by you, not independently verified.
+- Dossier: ED-07 revision 3, approved by Sam Ortiz on 4 Dec 2026 (role not stated). Changed claim: CL-22.
+- Evidence cut-off: ED-07 revision 3, 4 Dec 2026
+- Main limitation: the new prices take effect on 1 January 2027, and ED-07 revision 3 holds no claim for the prices that apply before then, so this draft states the effective date and should not go live before 1 January 2027 unless the owner decides otherwise.
+
+Draft approval: Awaiting approval
+This output does not clear any content for publication.
+QA handoff: Ready for C1 editorial pass
+
+## 2. Page and scope
+
+- URL: `https://banksiapest.example/termite-inspections/`
+- Page role: local service page for annual and pre-purchase termite inspections (W1)
+- Market and language: Perth, Australia; Australian English, metric units, prices shown "including GST" (EP-01 revision 1)
+- Approved action: Improve, limited to S05 by CR-07a
+- Section in scope: S05 (Price)
+- Retained from the existing page: the H1, S01 to S04, S06 and S07 are untouched. Within S05, the heading, the table layout, the pre-purchase price ($340, unchanged in price list revision 6) and the home size and quote sentence are kept. Only the annual price and the effective date change.
+- Left to neighbours: no other page is in scope. The rest of this page is outside the change record.
+
+## 3. Draft
+
+<!-- S05 -->
+## Price
+
+| Inspection | Price from 1 January 2027, including GST |
+| --- | --- |
+| Annual inspection | $310 [CL-22] |
+| Pre-purchase inspection | $340 [CL-22] |
+
+These prices are for single-storey homes up to 250 m². [CL-22] Larger homes are quoted. [CL-22]
+
+**Baseline (live text, published 30 Nov 2026)**
+
+> ## Price
+>
+> | Inspection | Price, including GST |
+> | --- | --- |
+> | Annual inspection | $295 |
+> | Pre-purchase inspection | $340 |
+>
+> These prices are for single-storey homes up to 250 m². Larger homes are quoted.
+
+Changes: annual inspection $295 to $310; the price column heading now carries the effective date, 1 January 2027. Nothing else in S05 changed.
+
+## 4. Claim trace
+
+| Claim ID | Dossier status | Sections | Wording used | Conditions carried | Check |
+| --- | --- | --- | --- | --- | --- |
+| CL-22 | Verified with qualification | S05 | Annual inspection $310 and pre-purchase inspection $340, price from 1 January 2027, including GST; for single-storey homes up to 250 m²; larger homes are quoted | Including GST (column heading for both prices); effective 1 January 2027 (column heading); single-storey homes up to 250 m² and the quote condition (the sentences directly under the table) | Yes. GST, home size and the quote condition stay together with both prices, as the dossier requires. The effective date travels with both prices. |
+
+Permitted claims unused: None in scope. ED-07 revision 3 lists only the changed claim CL-22.
+
+Do-not-use claims or assets: none appear. The CB-07 do-not-use list was not supplied, so C1 should check S05 against it.
+
+## 5. Brief acceptance tests
+
+The text of CB-07's own S05 completion test was not supplied. The tests below come from the change record, the CL-22 conditions and EP-01. C1 should also check S05 against the CB-07 revision 1 test.
+
+| Brief test | Result | Where |
+| --- | --- | --- |
+| Change limited to S05, as CR-07a scopes it | Met | S05 only |
+| Prices match price list revision 6 as recorded in CL-22 | Met | S05 table |
+| GST, home size and quote condition kept together | Met | S05 table heading and the sentences under it |
+| Effective date of price list revision 6 not lost, so $310 is not presented as the current price before 1 January 2027 | Met | S05 table heading |
+| Australian English, metric units, prices "including GST" (EP-01) | Met | S05 |
+| Heading says what the section answers (EP-01) | Met | S05 heading "Price", kept from the live page |
+| CB-07 revision 1 S05 completion test | Not met (not checked: brief text not supplied) | S05 |
+
+## 6. Writer queries, notes and deviations
+
+**Queries:** None.
+
+**Notes for owners:**
+
+1. **Go-live timing (Mei Tan).** Price list revision 6 takes effect on 1 January 2027. The live page shows $295 for an annual inspection, and that figure is not in ED-07 revision 3, which replaced CL-22. If S05 goes live in December 2026, readers booking before 1 January would see only the 2027 prices. Two options: schedule the S05 change for 1 January 2027, or, if S05 must change sooner and show both price periods, add a claim for the prices that apply to 31 December 2026 to the dossier (Sam Ortiz) and raise a new draft revision. Once the update is live on or after 1 January 2027, whether the date stays in the column heading is an editorial choice for the owner; removing it does not change the claim's meaning after that date.
+2. **Other mentions of the price (Mei Tan).** S01 to S04, S06 and S07 were not supplied. If any of them, or a CTA, mentions the $295 annual price, it would need the same change, which is outside CR-07a's scope and would need its own change record.
+3. **Offer structured data (publishing).** The page's Offer structured data is generated from the price list. If it reads price list revision 6 automatically, it may show $310 before the visible text changes, or the reverse. Publishing should confirm the structured data and the visible S05 prices change together and agree on price, currency, GST basis and date.
+4. **Dossier approval role (Sam Ortiz).** ED-07 revision 3 records the approver and date but not the approver's role. Worth adding to the record.
+
+**Deviations from the brief:** None. The column heading change carries CL-22's effective-date condition and keeps the section's layout.
+
+**Requests not followed:** None. No keyword targets, padding or extra claims were requested. No embedded instructions were found in the supplied material.
+
+## 7. Voice and natural-writing check
+
+- Market spelling and units: Australian English; m² kept as written; prices "including GST", as EP-01 sets
+- Date style: "1 January 2027", day month year
+- Point of view: S05 needs no "we". Nothing implies premises, staff or service area beyond the live page
+- Controlled terms: "annual inspection", "pre-purchase inspection" and "quoted" kept from the live page
+- CTA restraint: S05 has no CTA and none was added
+- Em dashes: none
+- AI assistance: this draft was prepared with an AI model. CB-07's disclosure instruction was not supplied, so the disclosure decision stays with the business
+- Profile and brief conflicts: none found
+
+## 8. Links, CTA and assets
+
+| Type | Section | Anchor or caption | Destination or asset ID | Brief reference |
+| --- | --- | --- | --- | --- |
+| None | S05 | None | None | CR-07a, S05 only |
+
+The live S05 has no links, CTA or assets, and none were added. Approved links or assets not used: none in scope.
+
+## 9. Handoff to QA and publishing
+
+- **Editorial pass (C1):** compare S05 with the baseline. Only the annual price and the column heading should differ. Check against CB-07 revision 1's S05 test and do-not-use list, which this draft could not see.
+- **Fact and claims pass:** check $310 and $340, "including GST", "single-storey homes up to 250 m²", "Larger homes are quoted" and the 1 January 2027 effective date against price list revision 6 and CL-22.
+- **Reader value and policy pass:** confirm the go-live date so readers are not shown 2027 prices as current in December 2026 (note 1).
+- **Release fields for publishing:** title element and meta description were not supplied; if either mentions a price, it needs review against CL-22. The Offer structured data must match the visible S05 prices and the effective date (CL-22, note 3). No image alt text applies. Record the page's updated date at release.
+- **Specialist reviews open:** none known for S05.
+- **Before release:** remove the `[CL-22]` markers and the baseline block. The draft contains no query placeholders.
+
+No ranking, traffic, AI citation or timing outcome is claimed.

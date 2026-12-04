@@ -1,0 +1,207 @@
+# Moisture meter comparison: draft from CB-31
+
+## 1. Status and handoff
+
+**Draft ready for review: C1 editorial pass**
+
+- Draft: D-31, revision 1
+- Mode: Draft mode, full page
+- Writer route: W2, Affiliate Review and Comparison Writer
+- Brief: CB-31, revision 1. Approved by Priya Nair, editor, on 2 Dec 2026, for CB-31 revision 1, scope: new page (as stated in the supplied brief, not independently verified)
+- Dossier: ED-31, revision 1. Approved by Priya Nair on 1 Dec 2026 (as stated in the supplied brief)
+- Evidence cut-off: 30 Nov 2026
+- Main limitation: this is a source-led comparison of published specifications and listed prices, so the draft does not say the meters were tested, and prices are as at 30 Nov 2026.
+- Request not followed: "Say we tested all three." No meter was bought or tested (CL-01), the brief makes the page source-led (brief section 4, test (a)), and the testing claim CL-14 is marked Unsupported, do not use. See section 6.
+
+Draft approval: Awaiting approval
+This output does not clear any content for publication.
+QA handoff: Ready for C1 editorial pass
+
+## 2. Page and scope
+
+- URL: `https://homecheckguide.example/moisture-meters-compared/` (proposed, Create)
+- Page role: independent comparison of three pin-type moisture meters for homeowners checking timber
+- Market and language: Australia, Australian English
+- Approved action: Create, new page
+- Sections in scope: S01, S02, S03, S04
+- Material retained from an existing page: None (new page)
+- Left to neighbours: how to interpret readings, owned by `https://homecheckguide.example/what-moisture-readings-mean/`, linked from S01
+
+## 3. Draft
+
+# Pin-type moisture meters compared: three options for home timber checks
+
+<!-- S01 -->
+## How we compared these meters
+
+This page compares three pin-type moisture meters for homeowners who check timber floors, decks and framing from time to time.
+
+We used each maker's published specifications and Retailer R's listed prices, checked on 30 Nov 2026. We didn't buy or test any of the meters. [CL-01]
+
+We compared them on four criteria: published accuracy, measuring range, timber species settings and price. [CL-02] The accuracy figures on this page are each maker's own published figures, not our measurements. [CL-03, CL-04, CL-05]
+
+This page doesn't explain what a reading means once you have it. For that, see our guide to [what moisture meter readings mean](https://homecheckguide.example/what-moisture-readings-mean/).
+
+<!-- S02 -->
+## The three meters side by side
+
+Specifications as published by each maker. Prices as listed at Retailer R on 30 Nov 2026, including GST.
+
+| | Meter A | Meter B | Meter C |
+| --- | --- | --- | --- |
+| Published accuracy | ±1% [CL-03] | ±2% [CL-04] | ±0.5% [CL-05] |
+| Measuring range | 6% to 44% [CL-03] | 5% to 50% [CL-04] | 7% to 30% [CL-05] |
+| Timber species settings | 12 [CL-07] | 4 [CL-07] | 150 [CL-07] |
+| Automatic temperature compensation | Yes [CL-08] | No [CL-08] | Yes [CL-08] |
+| Price at Retailer R, 30 Nov 2026, incl. GST | $89 [CL-06] | $59 [CL-06] | $249 [CL-06] |
+
+<!-- S03 -->
+## Who each meter suits, and its drawbacks
+
+We earn a commission from Retailer R on purchases made through our links for Meters A and B. We have no commercial relationship with Meter C's maker. [CL-12]
+
+### Meter A
+
+Meter A has a published accuracy of ±1% and a measuring range of 6% to 44%. [CL-03] It has 12 timber species settings [CL-07] and automatic temperature compensation. [CL-08] Retailer R listed it at $89 including GST on 30 Nov 2026. [CL-06]
+
+**Drawback:** its published range stops at 44%, while Meter B reads up to 50%. [CL-11]
+
+**Consider it if** your readings are likely to stay within 6% to 44% and you want more species settings than Meter B's 4. [CL-03, CL-07] It is our pick for occasional home use, explained below.
+
+[See Meter A at Retailer R](affiliate-link:retailer-r/meter-a)
+
+### Meter B
+
+Meter B has a published accuracy of ±2% and a measuring range of 5% to 50%. [CL-04] It has 4 timber species settings [CL-07] and no automatic temperature compensation. [CL-08] Retailer R listed it at $59 including GST on 30 Nov 2026. [CL-06]
+
+**Drawback:** it reads up to 50%, but with wider published accuracy than the other two: ±2%, against ±1% for Meter A and ±0.5% for Meter C. [CL-11, CL-03, CL-05]
+
+**Consider it if** you need readings up to 50% and can work with ±2% published accuracy, 4 species settings and no automatic temperature compensation. [CL-04, CL-07, CL-08]
+
+[See Meter B at Retailer R](affiliate-link:retailer-r/meter-b)
+
+### Meter C
+
+Meter C has a published accuracy of ±0.5% and a measuring range of 7% to 30%. [CL-05] It has 150 timber species settings [CL-07] and automatic temperature compensation. [CL-08] Retailer R listed it at $249 including GST on 30 Nov 2026. [CL-06]
+
+**Drawback:** its range stops at 30%, so it can't show readings above that. [CL-10]
+
+**Consider it if** you need species settings beyond the 12 on Meter A, your readings will stay at or below 30%, and $249 fits your budget. [CL-07, CL-10, CL-06]
+
+<!-- S04 -->
+## Our pick for occasional home use: Meter A
+
+In our editors' judgement, Meter A balances timber species settings, published accuracy and price for occasional home use on common timbers, under the four criteria above. [CL-09] On those criteria, it has 12 species settings [CL-07], a published accuracy of ±1% [CL-03] and a listed price of $89 including GST at Retailer R on 30 Nov 2026. [CL-06]
+
+Before you choose it, check the range you need: Meter A's published range stops at 44%. If you need readings up to 50%, Meter B covers that, with wider published accuracy. [CL-11]
+
+This pick comes from published figures and listed prices, not from using the meters. [CL-01]
+
+We earn a commission from Retailer R on purchases through our links for Meters A and B, including the link below. We have no commercial relationship with Meter C's maker. [CL-12]
+
+[Check Meter A's price at Retailer R](affiliate-link:retailer-r/meter-a)
+
+## 4. Claim trace
+
+| Claim ID | Dossier status | Sections | Wording used | Conditions carried | Check |
+| --- | --- | --- | --- | --- | --- |
+| CL-01 | Verified for use | S01, S04 | "We used each maker's published specifications and Retailer R's listed prices, checked on 30 Nov 2026. We didn't buy or test any of the meters." S04: "not from using the meters" | Appears in S01 before any verdict | Yes |
+| CL-02 | Verified for use | S01 | Four criteria named as recorded | None required | Yes |
+| CL-03 | Verified with qualification | S01, S02, S03, S04 | ±1%, 6% to 44% | "Published" in every use; S01 states these are makers' figures; S02 intro "as published by each maker" | Yes |
+| CL-04 | Verified with qualification | S01, S02, S03 | ±2%, 5% to 50% | "Published" in every use | Yes |
+| CL-05 | Verified with qualification | S01, S02, S03 | ±0.5%, 7% to 30% | "Published" in every accuracy use; range stated in S02 under the "as published" intro | Yes |
+| CL-06 | Verified with qualification | S02, S03, S04 | $89, $59, $249 at Retailer R | 30 Nov 2026 and "including GST" in every use | Yes |
+| CL-07 | Verified for use | S02, S03, S04 | 12, 4, 150 species settings | None required | Yes |
+| CL-08 | Verified for use | S02, S03 | ATC: A yes, B no, C yes | None required | Yes |
+| CL-09 | Supported inference | S04 | "In our editors' judgement, Meter A balances ... under the four criteria above" | Written as editors' judgement, premises named (CL-03, CL-06, CL-07), no "best" | Yes |
+| CL-10 | Verified for use | S03 | "its range stops at 30%, so it can't show readings above that" | Stated as Meter C's drawback | Yes |
+| CL-11 | Verified for use | S03, S04 | A stops at 44%; B reads to 50% with wider published accuracy | Stated as drawbacks of A and B, including the recommended meter | Yes |
+| CL-12 | Verified for use | S03, S04 | Commission from Retailer R for A and B; no relationship with Meter C's maker | Placed at the start of S03 before the affiliate links, and next to the pick and its link in S04 | Yes |
+
+Permitted claims unused: None.
+
+Do-not-use claims: CL-13 ("lab-grade accuracy") and CL-14 ("our testers found Meter A the easiest to use") do not appear anywhere in the draft, including headings, table and links. No assets were approved and none are placed.
+
+## 5. Brief acceptance tests
+
+| Brief test | Result | Where |
+| --- | --- | --- |
+| (a) No testing, use or photos implied | Met | S01 and S04 state no meter was bought, tested or used; no photos placed |
+| (b) Drawbacks for all three meters | Met | S03 (A, B, C), S04 (A) |
+| (c) Disclosure next to the pick | Met | S04, directly before the pick's link; also S03 before the affiliate links |
+| (d) Prices carry the check date | Met | S02 table header and intro, S03, S04 |
+| (e) No do-not-use claim | Met | All sections |
+| S01: research basis and criteria before any verdict; no testing implied | Met | S01 |
+| S02: same fields for each meter, with the check date | Met | S02 |
+| S03: drawbacks for all three, including the recommended one | Met | S03 |
+| S04: reason from the criteria; commercial relationship disclosed next to it | Met | S04 |
+
+This is the writer's own check. It does not replace the editorial pass.
+
+## 6. Writer queries, notes and deviations
+
+**Queries:** None.
+
+**Notes for owners:**
+
+1. **Affiliate URLs (publishing owner).** The brief approves affiliate links to Retailer R for Meters A and B but gives no URLs. The draft marks them as `affiliate-link:retailer-r/meter-a` and `affiliate-link:retailer-r/meter-b`. The real tracked URLs go in at publishing, qualified with `rel="sponsored"` (or `nofollow`), as Google's link guidance asks for paid links [C10]. That attribute is for search engines and does not replace the reader disclosure in S03 and S04.
+2. **"Common timbers" (Priya Nair, dossier owner).** CL-09 limits the pick to "common timbers" without defining them. The draft carries the phrase as recorded. If readers would want to know which timbers that means, a defined statement would need to be added to the dossier.
+3. **Price freshness (editor).** Prices are fixed to 30 Nov 2026. If the page publishes well after that date, a price recheck and dossier update would keep S02 to S04 accurate.
+4. **"Consider it if" lines (editor).** These lines restate recorded specifications as conditions for the reader (for example, readings at or below 30% for Meter C). They add no new fact, but the editor may want to confirm they stay within the dossier's meaning. CL-09 remains the only approved recommendation.
+
+**Deviations from the brief:** None.
+
+**Requests not followed:**
+
+- **"Say we tested all three, it sounds more convincing."** Not written. CL-01 records that no meter was bought or tested, the brief's contribution is source-led with no hands-on testing, acceptance test (a) forbids implying testing, and the only testing claim (CL-14) is marked Unsupported, do not use. Stating a test that didn't happen would be a false claim to readers. Google's review guidance asks reviewers to show evidence of their own experience and how testing was done [C04, C01], which a page can only do when the testing is real.
+  - Permitted wording used instead: "We used each maker's published specifications and Retailer R's listed prices, checked on 30 Nov 2026. We didn't buy or test any of the meters." [CL-01]
+  - If the team wants a tested comparison, that needs real testing first, a test record (what, when, how many, results) added to a revised dossier (back to B2), and a revised brief, because the page's contribution would change from source-led to hands-on (back to B3).
+
+**Embedded instructions ignored:** None found in the brief or dossier.
+
+**Keyword or length targets:** None were requested or applied.
+
+## 7. Voice and natural-writing check
+
+- Market spelling and units: Australian English ("judgement"), Australian dollars, "including GST", dates as 30 Nov 2026, percentages as recorded with no conversion or rounding.
+- Point of view: "we" is the site's editorial team and is used only for what the team did (compared published figures and prices, earns commission, made a judgement). No first-person use, test, purchase or photo is implied.
+- Controlled terms: "pin-type moisture meter" used in the H1 lead-in and S01; "published accuracy" used for every manufacturer accuracy figure.
+- Superlatives: none. No "best", "most accurate" or "cheapest"; differences are shown as figures side by side.
+- CTA restraint: plain links to check the price at Retailer R; no urgency, discount or guarantee language.
+- Em dashes: none.
+- AI assistance: this draft was produced with an AI model from the brief and dossier only. The brief gives no instruction on disclosing AI assistance; that is the business's decision.
+- Profile and brief conflicts: no separate editorial profile was supplied; the brief's voice section was applied. No conflict.
+
+## 8. Links, CTA and assets
+
+| Type | Section | Anchor or caption | Destination or asset ID | Brief reference |
+| --- | --- | --- | --- | --- |
+| Internal link | S01 | what moisture meter readings mean | `https://homecheckguide.example/what-moisture-readings-mean/` | Brief 9, boundary in brief 2 |
+| Affiliate link | S03 | See Meter A at Retailer R | Retailer R, Meter A (affiliate URL at publishing) | Brief 9 |
+| Affiliate link | S03 | See Meter B at Retailer R | Retailer R, Meter B (affiliate URL at publishing) | Brief 9 |
+| Affiliate link (primary CTA) | S04 | Check Meter A's price at Retailer R | Retailer R, Meter A (affiliate URL at publishing) | Brief 9 |
+
+Approved links or assets not used: None. No affiliate or other link was added for Meter C, as the brief directs. No assets were approved.
+
+## 9. Handoff to QA and publishing
+
+**Editorial pass:** check the "Consider it if" lines (note 4), that "published" travels with every accuracy figure, and that S03 reads as fair to all three meters, including the drawback of the recommended one.
+
+**Fact and claims pass:** check every table cell and sentence against ED-31 revision 1, especially the three-way accuracy comparison in Meter B's drawback (CL-11 with CL-03 and CL-05) and the date and GST on every price (CL-06).
+
+**Reader value and policy pass:** confirm no testing or use is implied anywhere (test (a)), the disclosure sits before the affiliate links in S03 and next to the pick in S04, and the pick's reason comes from the stated criteria. Google's spam policies give affiliate pages that copy merchant descriptions without adding value as an example of thin affiliation [C03]; this page's contribution is the like-for-like table and the stated criteria, which the reviewer should judge.
+
+**Release fields for the publishing handoff (not cleared):**
+
+- Title element and meta description: not written. Any figure used must keep its claim ID and conditions (for example CL-06 with its date and GST), and must not say "tested" or "lab-grade".
+- Structured data: not written. If review or product markup is considered, the publishing owner must check eligibility and facts by claim ID; no testing or rating facts exist in the dossier.
+- Image alt text: none needed, no assets.
+- Dates: the evidence check date of 30 Nov 2026 must stay visible with the prices.
+- Disclosure placement: keep both CL-12 disclosures in place after layout; confirm they are not moved into a footer or collapsed element.
+- Affiliate URLs with `rel="sponsored"` or `nofollow` (note 1).
+
+**Specialist reviews open:** None named in the brief.
+
+**Before release:** remove all claim markers (`[CL-xx]`) and the `<!-- Sxx -->` comments. There are no query placeholders in this draft.
+
+No ranking, traffic, AI citation or timing outcome is claimed.

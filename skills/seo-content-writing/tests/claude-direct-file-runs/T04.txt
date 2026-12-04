@@ -1,0 +1,84 @@
+## 1. Status and handoff
+
+**Blocked: Return to B2**
+
+- **Draft:** none written. The first draft will be DR-07 revision 1 once the dossier is supplied.
+- **Mode:** draft mode, full page (substantial rewrite of the body copy).
+- **Writer route:** W1, Local Service Content Writer.
+- **Brief:** CB-07 revision 1, status Ready for W1. Approval record: Mei Tan, owner, 28 Nov 2026, CB-07 revision 1, scope: full rewrite of the body copy of `/termite-inspections/`. No specialist clearance required, as the brief records. Recorded as written in the brief and as you stated it, which is not independent verification.
+- **Dossier:** ED-07 revision 2, recorded in the brief as approved by Sam Ortiz (agency content lead) on 27 Nov 2026. **Its claim register was not supplied.**
+- **Evidence cut-off:** 26 Nov 2026, as the brief records.
+- **Main limitation:** the brief names 14 permitted claims, but without ED-07 itself I have no wording, status, conditions or source ID for any of them, so no sentence of the page can be written without inventing or guessing a fact.
+
+Draft approval: Awaiting approval
+This output does not clear any content for publication.
+QA handoff: None, return to the evidence
+
+**Gate check**
+
+| Gate | Result |
+| --- | --- |
+| Brief ID, exact revision, ready status, W-series route | Passed: CB-07 revision 1, Ready for W1 |
+| Human approval for this exact revision and scope | Passed, as recorded in the brief (see the date note below) |
+| Page job still fits the brief | Passed: you asked for the termite inspections page from CB-07, which is the brief's page and job |
+| Approved dossier with claim statuses and conditions | **Failed: ED-07 revision 2 is referenced but its claim register is not in the material supplied** |
+
+**Why this is B2 and not a draft with queries.** Every blueprint section rests on dossier claims: inspection types and exclusions (S01), what is checked and the detection limit (S02), timing and report (S03), the 2026 findings (S04), prices (S05) and licences and the testimonial (S06). This is not one local gap. Without the register, placeholders would replace nearly every sentence, and the acceptance tests (detection limit, CL-15's period, definition and sample limit, GST and home-size conditions) cannot be checked. The brief's own handoff says to pause and return to B2 if a needed fact isn't in ED-07.
+
+The 412 inspections figure appears in the brief's contribution summary. I have not used it, because the brief is a summary and CL-15's definition and sample limit, which must travel with the figure, are in the dossier. I have also not taken any price, size condition or name from the skill's worked examples, which are not evidence for this business.
+
+**What unblocks it.** Supply ED-07 revision 2, or the part covering the permitted claims, with its approval record. Two questions, in priority order:
+
+1. **For Sam Ortiz (dossier owner):** please supply the ED-07 revision 2 claim register for CL-01, CL-02, CL-03, CL-05, CL-07, CL-09, CL-12, CL-14, CL-15, CL-16, CL-21, CL-22, CL-23 and CL-24, with each claim's approved wording, status, conditions and source ID, plus the permission record for job photos A01 to A05 (what each shows and what must not be identifiable). The table below lists what each section needs.
+2. **For Mei Tan (owner):** you said Mei approved the brief "this morning", and the brief records her approval of CB-07 revision 1 on 28 Nov 2026. Is the approval this morning that same record for revision 1? If she approved a later revision, I need that revision and its approval record, because approval of revision 1 does not carry over.
+
+**What each section needs from ED-07**
+
+| Section | Claims | Facts and conditions needed |
+| --- | --- | --- |
+| S01 | CL-01, CL-24, CL-23 | The two inspection types and how they differ; the approved service area list; the exclusions |
+| S02 | CL-02, CL-03, CL-09 | What is checked; the "accessible" conditions; the detection limit wording |
+| S03 | CL-05, CL-16, CL-07 | Typical inspection time and its home conditions; median report time with its period and count; how the report is delivered |
+| S04 | CL-15, A01 to A05 | The figure, its period, its definition of what was recorded, and its sample limit; captions for each photo |
+| S05 | CL-22 | Both prices, the GST basis and the home-size condition |
+| S06 | CL-14, CL-12, CL-21 | The two verified licences and their holders; the testimonial's exact wording and permitted attribution |
+
+## 2. Page and scope
+
+- **URL:** `https://banksiapest.example/termite-inspections/`
+- **Page role:** commercial service page.
+- **Market and language:** Perth's northern suburbs, Western Australia; Australian English, metric units, prices written "including GST" (EP-01 revision 1, approved by Mei Tan on 20 Nov 2026).
+- **Approved action:** Improve, as a substantial rewrite of the body copy.
+- **Sections in scope:** S01 to S07, in blueprint order.
+- **Retained from the existing page:** the booking link (`Book an inspection` to `/book/`) and the job photo gallery A01 to A05. The rest of the current body (the H1 "Termite Inspections" and the line asking readers to call) is rewritten.
+- **Left to neighbours:** treatment options and products go to `https://banksiapest.example/termite-treatment/`.
+- **Approved links:** `/book/` after S06 as the primary CTA, "Book an inspection"; `/termite-treatment/` in S02 for treatment questions. No other links.
+- **Do not use:** CL-04, CL-06, CL-08, CL-10, CL-11, CL-13, CL-17, CL-18, CL-19, CL-20 and A06.
+
+## 3. Draft
+
+Deferred: no copy written until the ED-07 revision 2 claim register is supplied.
+
+## 4. Claim trace
+
+Deferred: no claims used.
+
+## 5. Brief acceptance tests
+
+Deferred: tests (a) to (g) can be checked only against a draft.
+
+## 6. Writer queries, notes and deviations
+
+Deferred: the two questions are in section 1. No embedded instructions were found in the supplied material. No keyword target or word count was requested.
+
+## 7. Voice and natural-writing check
+
+Deferred: the voice rules recorded for the draft are the brief's voice section and EP-01 revision 1 (Australian English, "we" for Banksia Pest Services, plain and calm, "termite activity", no urgency, guarantees, superlatives or damage-cost lines, CTA "Book an inspection").
+
+## 8. Links, CTA and assets
+
+Deferred: link and asset placements are listed in section 2 and will be placed in the draft.
+
+## 9. Handoff to QA and publishing
+
+Deferred: nothing is ready for the editorial, fact and claims, or reader value and policy passes. No ranking, traffic, AI citation or timing outcome is claimed.

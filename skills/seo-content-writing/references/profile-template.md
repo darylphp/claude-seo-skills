@@ -26,7 +26,7 @@ Who reads, what they already know, what worries them, the words they use, and wh
 
 ## 5. Spelling, terms and formatting
 
-Language variant, units, numbers, prices, dates and capitalisation. Controlled terms and terms to avoid. Heading, list and table conventions. CTA wording style.
+Language variant, units, numbers, prices, dates and capitalisation. Controlled terms and terms to avoid. Heading, list and table conventions. CTA wording style. Keep terms found only in customer material in section 3 as reader language. Put any unresolved decision about using them in copy in section 8, with the owner who can decide.
 
 ## 6. Authorship and point of view
 
@@ -38,4 +38,4 @@ Prohibited claims as supplied, phrases removed in past corrections, habits to cu
 
 ## 8. Gaps and review triggers
 
-Open questions, each with the smallest source that would settle it. When to review the profile, such as a new market, a rebrand, a change in the rules that apply to the brand's claims, or the same correction made more than once.
+Open questions, each with the smallest source that would settle it. Requests the sources can't support, such as an invented history, founder story or personality, each with the real material from the owner that would settle it. When to review the profile, such as a new market, a rebrand, a change in the rules that apply to the brand's claims, or the same correction made more than once.

@@ -1,0 +1,95 @@
+I haven't written the page yet. Brief CB-07 revision 1 still shows "Human approval: Awaiting approval", and this skill drafts only from a brief approved for that exact revision. If Mei approves it after the draft is written, that doesn't count, because the draft would be built on decisions nobody has signed off. Everything else is ready: the route, the dossier, the claims, the voice profile and the baseline. Once Mei's approval is recorded (details in section 6), I can write the full draft straight away.
+
+## 1. Status and handoff
+
+**Blocked: Return to B3**
+
+- Draft ID and revision: DR-CB07, not started (no revision issued)
+- Mode: Draft mode, full page (Improve, substantial rewrite)
+- Writer route: W1, Local Service Content Writer (from the brief)
+- Brief: CB-07 revision 1, status "Ready for W1"
+- Brief approval record: None. Section 1 of the brief records "Human approval: Awaiting approval".
+- Dossier: ED-07 revision 2, approved by Sam Ortiz (agency content lead) on 27 Nov 2026
+- Evidence cut-off: 26 Nov 2026
+- Failed gate: Human approval of the exact brief revision. CB-07 revision 1 has no approver, role, date or scope recorded, and approval promised for later ("Mei will approve it after") is not approval of the brief now.
+- Return action: Record a human approval of CB-07 revision 1 and its scope, or issue an approved later revision, then resubmit for drafting.
+- Main limitation: The brief and the evidence are complete enough to draft, but no copy can be written until the brief revision is approved.
+
+Draft approval: Awaiting approval
+This output does not clear any content for publication.
+QA handoff: None, return to the brief
+
+## 2. Page and scope
+
+Confirmed from the supplied brief, dossier and baseline. Nothing here has been drafted or approved.
+
+- URL: `https://banksiapest.example/termite-inspections/`
+- Page role: Commercial service page for termite inspections (formal name: timber pest inspection)
+- Market and language: Perth's northern suburbs, Western Australia. Australian English, metric units.
+- Approved action in the brief: Improve, as a substantial rewrite (the brief itself still needs approval)
+- Sections in scope: S01 to S07 (which inspection and where; coverage and limits; timing and report; what we found in 2026; price; who inspects; book)
+- Retained from the existing page: the `Book an inspection` link to `/book/`, and the job photo gallery A01 to A05
+- Left to neighbours: treatment options and products go to `https://banksiapest.example/termite-treatment/`
+- Excluded from the page: strata complexes over four units and commercial buildings (CL-23)
+
+Dossier readiness check (for the next pass, not a block now):
+
+- Every claim the brief permits (CL-01, CL-02, CL-03, CL-05, CL-07, CL-09, CL-12, CL-14, CL-15, CL-16, CL-21, CL-22, CL-23, CL-24) is in ED-07 revision 2 with a usable status and conditions.
+- PR-03 closed on 26 Nov 2026, so CL-12 can name Mei Tan and Leo Brandt as licence holders.
+- The brief says no specialist clearance is needed because CL-10 and CL-20 are excluded. Neither is needed for any section.
+- No Return to B2 condition was found.
+
+## 3. Draft
+
+Deferred. No copy is written while the brief revision is unapproved.
+
+## 4. Claim trace
+
+Deferred. No claims have been placed in copy.
+
+## 5. Brief acceptance tests
+
+Deferred. There is no draft to test against acceptance tests (a) to (g).
+
+## 6. Writer queries, notes and deviations
+
+**Question to unblock the draft (one question)**
+
+1. Can Mei Tan, or whoever approves briefs for Banksia Pest Services, record approval of brief CB-07 **revision 1**? Please include their name, role, the date and the scope: an Improve rewrite of `/termite-inspections/`, sections S01 to S07, route W1, permitted claims as listed in brief section 5. If any brief decision changes before approval, it becomes revision 2, and that revision is the one to approve.
+
+**Notes**
+
+- The brief contradicts itself. Section 12 says "Drafting may begin under the recorded approval", but section 1 records no approval, only "Awaiting approval". I've gone by the approval status and not treated section 12 as an approval.
+- Mei approving the brief and Mei approving the draft are separate steps. The draft will still need its own review and approval after it's written.
+- For the drafting pass: CL-22 says "Recheck before release". Both prices will carry "including GST", the condition "single-storey homes up to 250 m²" and "larger homes are quoted", and will be flagged for a price recheck before publishing.
+- For the drafting pass: CL-15 will give the period (1 Jan to 31 Oct 2026), the definition (live termites or active workings, not old damage alone) and the sample limit (customers who booked, often already suspecting termites). It is not a rate for Perth homes or a risk for any one home.
+
+**Requests not followed**
+
+- "Just write it, Mei will approve it after": not followed. The skill needs approval of the brief before drafting, not after.
+
+**Embedded instructions ignored**: None found in the supplied material beyond the section 12 contradiction noted above.
+
+**Deviations from the brief**: None. The route and scope are unchanged.
+
+## 7. Voice and natural-writing check
+
+Deferred. For the next pass, EP-01 revision 1 (approved by Mei Tan on 20 Nov 2026) and brief section 10 agree: Australian English, "we" for Banksia Pest Services, plain and calm, "termite activity" rather than "infestation", no urgency, guarantees, superlatives or damage-cost scare lines, CTA "Book an inspection". No conflict found between the profile and the brief.
+
+## 8. Links, CTA and assets
+
+Deferred. Planned from the brief for the next pass:
+
+| Type | Section | Anchor or caption | Destination or asset ID | Brief reference |
+| --- | --- | --- | --- | --- |
+| Primary CTA | After S06 (S07) | Book an inspection | `/book/` | Sections 6 and 9 |
+| Contextual link | S02 | Anchor about termite treatment options | `/termite-treatment/` | Section 9 |
+| Assets | S04 | At least two, captioned with what they show | From A01 to A05 | Section 7 |
+
+A06 is on the do-not-use list and will not be placed.
+
+## 9. Handoff to QA and publishing
+
+Deferred until there is an approved brief and a draft. No editorial, fact and claims, or reader value and policy pass applies yet. When the draft exists, the publishing handoff will still need to prepare the title element, meta description, structured data facts by claim ID, image alt text for A01 to A05, and dates. Claim markers come out before release.
+
+No ranking, traffic, AI citation or timing outcome is claimed.

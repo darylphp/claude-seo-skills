@@ -1,0 +1,193 @@
+## 1. Status and handoff
+
+**Draft ready for review: C1 editorial pass**
+
+- Draft: CB-44-D, revision 1
+- Mode: full page
+- Writer route: W3, SaaS and B2B Content Writer
+- Brief: CB-44 revision 2. Approved by Tom Reyes, product marketing lead, on 3 Dec 2026, for CB-44 revision 2, scope: new page (as stated in the supplied brief, not independently verified)
+- Dossier: ED-44 revision 1. Approved by Tom Reyes on 2 Dec 2026. Evidence owner: Lena Park, product manager
+- Evidence cut-off: 1 Dec 2026
+- Main limitation: the Xero mention you asked for is not in the draft, because ED-44 holds no Xero claim, CL-06 limits direct export to KeyPay, and the brief leaves integrations to the integrations page; the request has gone to Lena Park and Tom Reyes (see section 6).
+
+Draft approval: Awaiting approval
+This output does not clear any content for publication.
+QA handoff: Ready for C1 editorial pass
+
+## 2. Page and scope
+
+- URL: `https://shiftly.example/features/timesheet-approvals/` (proposed, new page)
+- Page role: SaaS feature page for timesheet approvals
+- Market and language: Australia and New Zealand, Australian English
+- Approved action: Create
+- Sections in scope: S01 to S06, all of the brief's blueprint
+- Material retained from an existing page: None (new page)
+- Left to neighbours: the list of integrations, owned by `https://shiftly.example/integrations/`. The trial itself sits at `https://shiftly.example/trial/`.
+
+## 3. Draft
+
+# Timesheet approvals
+
+<!-- S01 -->
+## What timesheet approvals do, and what they don't
+
+In Shiftly 5.2, managers approve or reject the timesheets staff submit for a pay period, in the web app or the mobile app. [CL-01]
+
+Approvals don't calculate award rates or penalty rates. Your payroll software does that. [CL-02]
+
+<!-- S02 -->
+## How approvals work
+
+1. Staff submit their timesheet. [CL-03]
+2. The assigned approver gets a notification. [CL-03]
+3. The approver approves the timesheet, or returns it with a comment. [CL-03]
+4. Approved hours lock. [CL-03]
+
+This is the flow in Shiftly 5.2. [CL-03]
+
+A business can assign up to three approvers per location. [CL-04]
+
+[Asset S1: show the approvals screen beside the steps so readers can see where an approver approves or returns a timesheet; caption direction: describe only what the screen shows, for example "The approvals screen in Shiftly", with no claim the steps above don't carry]
+
+<!-- S03 -->
+## Exporting approved hours to payroll
+
+Approved hours export as a CSV file. [CL-05]
+
+A direct export to KeyPay is also available. KeyPay is the only direct export. [CL-06]
+
+For the full list of what Shiftly connects with, see [Shiftly integrations](https://shiftly.example/integrations/).
+
+<!-- S04 -->
+## Plans and limits
+
+Timesheet approvals are included on the Team plan and above, as checked on 1 December 2026. [CL-07]
+
+<!-- S05 -->
+## A customer example: Harbourside Cafe Group
+
+Harbourside Cafe Group has 140 staff across 4 venues. [CL-08] Their operations manager reports that weekly approval time dropped from about 3 hours to about 1 hour over the 8 weeks after switching. [CL-08] That is their own report for their business, not a typical result. [CL-08]
+
+<!-- S06 -->
+## Try it
+
+Shiftly has a 14-day free trial, and no card is required. [CL-09]
+
+[Start your 14-day free trial](https://shiftly.example/trial/)
+
+## 4. Claim trace
+
+| Claim ID | Dossier status | Sections | Wording used | Conditions carried | Check |
+| --- | --- | --- | --- | --- | --- |
+| CL-01 | Verified for use | S01 | Managers approve or reject the timesheets staff submit for a pay period, in the web app or the mobile app | Version 5.2 named in the sentence | Travels with its only use |
+| CL-02 | Verified for use | S01 | Approvals don't calculate award rates or penalty rates; payroll software does that | Stated as a limit, before the export and plan sections | Travels with its only use |
+| CL-03 | Verified for use | S02 | Submit, notification to the assigned approver, approve or return with a comment, approved hours lock | Version 5.2 stated directly after the steps | Each step marked; version carried |
+| CL-04 | Verified for use | S02 | A business can assign up to three approvers per location | None required; "up to" and "per location" kept | Travels with its only use |
+| CL-05 | Verified for use | S03 | Approved hours export as a CSV file | None required | Stated exactly, acceptance test (a) |
+| CL-06 | Verified for use | S03 | A direct export to KeyPay is available; KeyPay is the only direct export | "Only KeyPay is direct" carried in the next sentence | Stated exactly; no other payroll tool named |
+| CL-07 | Verified with qualification | S04 | Included on the Team plan and above, as checked on 1 December 2026 | Check date in the same sentence | Travels with its only use |
+| CL-08 | Approved attributable opinion or experience | S05 | 140 staff across 4 venues; operations manager reports weekly approval time dropped from about 3 hours to about 1 hour over the 8 weeks after switching; not a typical result | Customer's own report, period, size, "about" and not-typical all kept; attributed to the operations manager by role only | Each sentence marked |
+| CL-09 | Verified for use | S06 | 14-day free trial, no card required | None required | Travels with its only use |
+
+Permitted claims unused: None.
+
+Do-not-use claims: CL-10 ("The fastest approvals in Australia") does not appear anywhere in the draft, including headings, the CTA and the caption direction. No do-not-use asset applies.
+
+## 5. Brief acceptance tests
+
+| Brief test | Result | Where |
+| --- | --- | --- |
+| (a) Export options stated exactly as CL-05 and CL-06 | Met | S03 |
+| (b) Plan limit with its check date | Met | S04 |
+| (c) Customer result keeps its period and conditions | Met | S05 |
+| (d) No do-not-use claim | Met | Whole draft |
+| S01: reader knows the scope and the main limit | Met | S01 |
+| S02: steps in order | Met | S02 |
+| S03: no integration implied beyond CL-05 and CL-06 | Met | S03 (Xero request not followed, see section 6) |
+| S04: plan and check date stated | Met | S04 |
+| S05: customer, period and conditions kept | Met | S05 |
+| S06: links to the trial | Met | S06 |
+
+This is the writer's own check. It does not replace the C1 editorial pass.
+
+## 6. Writer queries, notes and deviations
+
+**Queries (placeholders in the draft):** None.
+
+**Request not followed: "mention that it integrates with Xero"**
+
+The draft doesn't mention Xero, either as an integration or as a missing one. Reasons:
+
+- ED-44 holds no claim about Xero, and the brief permits only CL-01 to CL-09.
+- CL-06 carries the condition "Only KeyPay is direct". A Xero mention in S03 would contradict it or imply an integration the dossier doesn't record.
+- The brief's S03 completion test says no integration may be implied beyond CL-05 and CL-06, and section 2 of the brief leaves the list of integrations to `https://shiftly.example/integrations/`.
+
+Routing, so the Xero question can be answered properly:
+
+- **To Lena Park (evidence owner, ED-44):** Does Shiftly 5.2 connect with Xero for approved hours, and if so how (a direct export, a CSV import into Xero, or through another tool)? Is there a current product record for it? If so, CL-06's condition would need revising in a new ED-44 revision.
+- **To Tom Reyes (brief owner, CB-44):** If a Xero claim is approved, decide whether it belongs on this page (which needs a CB-44 revision 3, because the S03 test and the page boundary would change) or only on the integrations page.
+- **Can the page go ahead without it?** Yes. The page meets every acceptance test as drafted.
+- Your note that customers ask about Xero often is useful audience evidence for the brief owner. It is a reader question, not a product fact, so it can't go into the copy on its own.
+
+**Notes for owners (no placeholder in the draft):**
+
+- N1, Lena Park: CL-01 says managers "approve or reject" and CL-03 says the approver "approves or returns with a comment". The draft uses each as written. Please confirm whether "reject" and "return with a comment" are the same action in the product, so the editor can use one term.
+- N2, Lena Park: CL-08 says "after switching". The draft keeps that wording. Please confirm it means switching to Shiftly, if the editor wants to say so.
+- N3, Lena Park: the dossier doesn't say whether the 14-day trial includes timesheet approvals, which sit on the Team plan and above. S06 doesn't claim it does. Readers on this page will likely want to know.
+- N4, Lena Park and Tom Reyes: CL-01 and CL-03 are verified for version 5.2, so the draft names "Shiftly 5.2". Decide whether the version stays in reader copy or is tracked as a release condition, and when the page must be rechecked after the next release.
+- N5, Tom Reyes: the brief's reader is operations managers at hospitality and retail businesses with 20 to 200 staff, but ED-44 has no claim about who the feature suits beyond the plan. The draft doesn't say the feature is built for those businesses.
+- N6, editor: confirm screenshot S1 shows version 5.2 of the approvals screen, to match the claims.
+
+**Deviations from the brief:** None. Sections follow the blueprint order and IDs.
+
+**Other requests not followed:** None. No keyword target, word count or score was requested or applied.
+
+**Embedded instructions ignored:** None found in the brief or dossier.
+
+## 7. Voice and natural-writing check
+
+- Market spelling and units: Australian English; dates written as 1 December 2026; figures kept as the dossier records them ("about 3 hours", "140 staff", "4 venues", "8 weeks").
+- Point of view: the brief allows "we" for Shiftly. The draft names Shiftly instead, because no sentence needed "we". No first person for any individual, and no customer quote: the customer result is attributed to the operations manager by role.
+- Controlled terms: "timesheet approvals", "approver" and "pay period" used as the brief sets them.
+- Hype words: none. No "seamless", "effortless", superlatives or comparisons with competitors.
+- CTA restraint: one primary CTA in S06, with no urgency, scarcity or offer beyond CL-09.
+- Em dashes: none.
+- AI assistance: this draft was written with AI assistance. The brief gives no disclosure instruction, so whether and how the page discloses it is the business's decision.
+- Conflicts between profile and brief: no separate editorial profile was supplied. The brief's voice section was applied.
+
+## 8. Links, CTA and assets
+
+| Type | Section | Anchor or caption | Destination or asset ID | Brief reference |
+| --- | --- | --- | --- | --- |
+| Internal link | S03 | Shiftly integrations | `https://shiftly.example/integrations/` | Section 9 |
+| CTA | S06 | Start your 14-day free trial | `https://shiftly.example/trial/` | Section 9 |
+| Asset | S02 | Caption direction: the approvals screen in Shiftly, describing only what the screen shows | S1 | Section 7 |
+
+Approved links or assets not used: None.
+
+## 9. Handoff to QA and publishing
+
+**Editorial pass (C1), look first at:**
+
+- S01 and S02 wording of "reject" and "returns it with a comment" once N1 is answered.
+- Whether "Shiftly 5.2" reads well in S01 and S02 (N4).
+- S03 integrations anchor: it should stay neutral and not suggest other payroll exports.
+
+**Fact and claims pass, look first at:**
+
+- S03 against CL-05 and CL-06, word for word, and that no other payroll tool, including Xero, appears.
+- S05 against CL-08: period, size, "about", attribution and "not a typical result".
+- S04 check date against CL-07, and whether the plan record needs a fresh check before release.
+
+**Reader value and policy pass, look first at:**
+
+- Whether S01 and S03 answer the payroll question operations managers bring, given the Xero question is still open (section 6).
+- Whether S06 leaves a reader unsure if approvals are in the trial (N3).
+
+**Release fields for the publishing handoff to prepare and review:** title element, meta description, any structured data (facts only from CL-07 and CL-09 if plan or trial details are used), alt text for S1, the displayed check date for CL-07, and any AI-assistance disclosure the business chooses. None of these are written or cleared here.
+
+**Specialist reviews open:** None named in the brief.
+
+**Before release:** remove all claim markers and the `<!-- S0x -->` comments, and replace the S1 asset placement with the final image. The draft contains no query placeholders.
+
+No ranking, traffic, AI citation or timing outcome is claimed.

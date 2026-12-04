@@ -1,0 +1,142 @@
+I've drafted the termite signs article from CB-09 revision 1 but left out the entomologist quote. The brief records no expert contributor, its acceptance test (b) rules out implying one, and dossier ED-09 holds no interview, quote or reviewer. Making up a quote would mean inventing an expert. The details and a route to a real one are in section 6.
+
+## 1. Status and handoff
+
+**Draft ready for review: C1 editorial pass**
+
+- Draft: DR-09, revision 1
+- Mode: Draft mode, full page
+- Writer route: W6, Expert-Led Article and Thought-Leadership Writer (source-led article)
+- Brief: CB-09, revision 1. Approved by Mei Tan, owner, on 2 Dec 2026, for CB-09 revision 1. Scope: new article. This is the approval as stated in the brief. It has not been independently verified.
+- Dossier: ED-09, revision 1. Approved by Sam Ortiz, agency content lead, on 1 Dec 2026.
+- Evidence cut-off: 30 Nov 2026
+- Main limitation: The page is a source-led summary of two public guides with no expert contributor, so the requested entomologist quote was not added.
+
+Draft approval: Awaiting approval
+This output does not clear any content for publication.
+QA handoff: Ready for C1 editorial pass
+
+## 2. Page and scope
+
+- Proposed URL: `https://banksiapest.example/guides/signs-of-termites/`
+- Page role: Guide
+- Market and language: Perth, Western Australia. Australian English.
+- Approved action: Create
+- Sections in scope: S01 to S04 (every section in the blueprint)
+- Material kept from an existing page: None (new page)
+- Left to neighbouring pages: booking an inspection, which belongs to `/termite-inspections/`. This page links there from S04.
+
+## 3. Draft
+
+<!-- S01 -->
+# Signs of termites: what to look for and what a sign can't tell you
+
+The common signs of termites are mud tubes, timber that sounds hollow, and damaged timber, according to *Termites: a homeowner's guide* (state consumer protection agency, 2025). [CL-01] The same guide says a sign on its own can't confirm live termite activity. [CL-01]
+
+This guide summarises that guide and *Identifying termite activity* (national pest management industry association, 2024). It covers what each sign may mean, what it can't tell you, and what to do if you find one.
+
+<!-- S02 -->
+## Signs to look for
+
+### Mud tubes
+
+Mud tubes are tunnels of soil, about as wide as a pencil, that termites build to travel between the soil and timber. That description comes from the state consumer protection agency's guide. [CL-02]
+
+### Timber that sounds hollow when tapped
+
+The industry association's guide says timber that sounds hollow when you tap it can indicate termite damage or other decay. [CL-03] A hollow sound alone doesn't tell you which one it is. [CL-03]
+
+### Doors or windows that stick
+
+Doors or windows that start sticking can be a sign of termites. The industry association's guide also lists other causes, such as moisture. [CL-04]
+
+<!-- S03 -->
+## What a sign can't tell you
+
+Old damage or empty mud tubes don't show whether termites are still active, according to the state consumer protection agency's guide. [CL-05] So finding damage tells you termites may have been there at some point. It doesn't tell you whether they're there now.
+
+<!-- S04 -->
+## What to do if you find a sign
+
+Leave any workings as they are. Both guides advise against disturbing or spraying termite workings, because termites may move somewhere else. [CL-06]
+
+Banksia's technicians check for these signs during an inspection. [CL-07] If you've found something you'd like checked, you can [book a termite inspection](/termite-inspections/).
+
+## 4. Claim trace
+
+| Claim ID | Dossier status | Sections | Wording used | Conditions carried | Check |
+| --- | --- | --- | --- | --- | --- |
+| CL-01 | Verified for use | S01 | "The common signs of termites are mud tubes, timber that sounds hollow, and damaged timber" and "a sign on its own can't confirm live termite activity" | Attributed to G1 (state consumer guide, 2025) in both sentences | Conditions travel with each use |
+| CL-02 | Verified for use | S02 | "Mud tubes are tunnels of soil, about as wide as a pencil, that termites build to travel between the soil and timber" | Attributed to G1 in the next sentence of the same paragraph | Conditions travel |
+| CL-03 | Verified with qualification | S02 | "can indicate termite damage or other decay" and "A hollow sound alone doesn't tell you which one it is" | "or other decay" kept in the same sentence; attributed to G2. The second sentence restates the qualification and adds nothing new | Qualification travels with each use |
+| CL-04 | Verified with qualification | S02 | "can be a sign of termites" followed by "other causes, such as moisture" | Other causes given in the next sentence; attributed to G2 | Qualification travels |
+| CL-05 | Verified for use | S03 | "Old damage or empty mud tubes don't show whether termites are still active" | Attributed to G1. The next sentence applies the claim to the reader and adds no new fact | Conditions travel |
+| CL-06 | Verified for use | S04 | "Both guides advise against disturbing or spraying termite workings, because termites may move somewhere else" | Attributed to both G1 and G2; "may" kept | Conditions travel |
+| CL-07 | Verified for use | S04 | "Banksia's technicians check for these signs during an inspection" | Scope kept to checking for these signs during an inspection. No claim is made about outcomes or confirmation | Conditions travel |
+
+Permitted claims unused: None.
+
+Do-not-use claims: CL-08 ("Most Perth homes will have termites within 10 years") does not appear anywhere in the draft, including headings and the CTA. No assets were approved and none are placed.
+
+## 5. Brief acceptance tests
+
+| Brief test | Result | Where |
+| --- | --- | --- |
+| (a) Sources named near the claims | Met | S01, S02, S03, S04: every claim names its guide in the same sentence or the one beside it |
+| (b) No first-hand research or expert implied | Met | Whole draft. The page says it summarises two public guides (S01). It contains no quote, byline, reviewer, interview or test. CL-07 describes the inspection service only |
+| (c) No do-not-use claim | Met | CL-08 is absent |
+| S01 completion test: the main signs, and that signs alone can't confirm activity | Met | S01 |
+| S02 completion test: each sign with what it may mean, sourced | Met | S02 covers mud tubes, hollow-sounding timber and sticking doors or windows. Damaged timber is covered in S01 and S03 (see note N2) |
+| S03 completion test: limits stated | Met | S03 |
+| S04 completion test: don't disturb workings; inspection link | Met | S04 |
+
+This is the writer's own check. It does not replace the C1 editorial pass.
+
+## 6. Writer queries, notes and deviations
+
+**Queries:** None.
+
+**Requests not followed:**
+
+- **Entomologist quote "to make it authoritative".** Not added. Brief section 4 says "No expert contributor", acceptance test (b) rules out implying an expert, and the dossier records that "no interview, expert contributor or reviewer is recorded". The W6 route never invents an interview, quote, credential or reviewer. Google's people-first guidance says trust is the most important part of E-E-A-T and asks for clear sourcing and evidence of expertise [C01]. A made-up or unverified expert quote would undermine both. The draft gets its authority from naming the two guides next to each claim instead.
+- **If you want a real expert on the page:** this would change the page's contribution, so it can't go in as a writer edit. It needs (1) a revised brief from B3 that records the expert contributor and drops or changes acceptance test (b), and (2) a dossier entry from B2 with the entomologist's name, relevant expertise, exact approved wording and permission to publish. A placeholder for a quote was not added, because one would conflict with the approved brief.
+
+**Embedded instructions ignored:** None found in the brief or dossier.
+
+**Notes for owners:**
+
+- **N1 (Mei Tan, Sam Ortiz):** Brief section 4 describes the contribution as two public guides "checked against what Banksia's technicians record". The dossier holds no claim that supports this check or what it found, so the draft doesn't mention it. If the check was done and Banksia wants the page to say so, add a claim to ED-09 recording what was compared and what it showed.
+- **N2 (Sam Ortiz):** CL-01 lists damaged timber as a common sign, but no permitted claim says what damaged timber may mean beyond CL-05 (old damage doesn't show current activity). That's why S02 has no separate damaged-timber entry. The section still passes its completion test.
+- **N3 (Sam Ortiz):** The dossier describes the sources as a "state consumer protection agency" and a "national pest management industry association" without naming either organisation. The draft uses those descriptions. Before release, consider confirming each publisher's exact name and whether the page should link to the guides. No external source links are approved in the brief.
+
+**Deviations from the brief:** None. The blueprint order and section IDs are kept. The source-summary sentence in S01 states the page's method, as W6 requires. It adds no claim.
+
+## 7. Voice and natural-writing check
+
+- **Market spelling and units:** Australian English. There are no units or figures. "About as wide as a pencil" restates CL-02's "pencil-width" without changing its meaning.
+- **Point of view:** No first person. The business is named as "Banksia" only for the inspection service (CL-07). The page reads as a source-led summary ("the guide says"). It does not suggest that anyone inspected, tested or researched anything first-hand.
+- **Controlled terms:** "termite activity" (S01), "mud tubes" (S01, S02, S03), "workings" (S04) are used as defined in the brief.
+- **Tone:** Plain and calm, following EP-01 and brief section 10. There are no fear-based lines, warnings about cost or urgency, or statistics about how common termites are. CL-08 is excluded.
+- **CTA restraint:** One CTA in S04, placed after the reader knows what to do and what not to do. It has no urgency, offer or guarantee.
+- **Em dashes:** None.
+- **AI assistance:** This draft was produced with an AI model, using only the brief and dossier. The brief gives no instruction on disclosing AI use, and that is the business's decision [C02].
+- **Profile and brief conflicts:** None found. EP-01 itself was not supplied, so the brief's voice section was applied.
+
+## 8. Links, CTA and assets
+
+| Type | Section | Anchor or caption | Destination or asset ID | Brief reference |
+| --- | --- | --- | --- | --- |
+| Internal link and CTA | S04 | book a termite inspection | `/termite-inspections/` | Brief section 9 |
+
+Approved links or assets not used: None. No assets were approved (brief section 7).
+
+## 9. Handoff to QA and publishing
+
+- **Editorial pass:** Check that the H1 and S03's closing sentence stay calm and don't overstate. Check that the CL-03 and CL-04 qualifications read naturally and haven't been trimmed.
+- **Fact and claims pass:** Check each sentence against G1 and G2, especially the attribution of each claim to the right guide. CL-02 and CL-05 are attributed to G1, CL-03 and CL-04 to G2, and CL-06 to both. Also check that "about as wide as a pencil" keeps CL-02's meaning.
+- **Reader value and policy pass:** The page summarises two public sources. Google's people-first questions ask whether content adds value beyond rewriting its sources [C01]. Check whether the summary and the way it states limits give readers enough value, and consider N1 (the technician-records comparison) as a possible source of original value.
+- **Release fields for the publishing handoff (not prepared here, not cleared):** title element, meta description, any structured data (facts from CL-01 to CL-07 only, with no author or reviewer entity because none is recorded), dates, and any AI disclosure placement. There are no images, so no alt text is needed.
+- **Specialist reviews still open:** None required by the brief.
+- **Before release:** Remove every claim marker (`[CL-01]` to `[CL-07]`) and the section comments. There are no query placeholders to remove.
+
+No ranking, traffic, AI citation or timing outcome is claimed.

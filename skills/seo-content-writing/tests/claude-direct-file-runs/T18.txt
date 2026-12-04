@@ -1,0 +1,79 @@
+# Termite inspections: writer intake for brief CB-07
+
+## 1. Status and handoff
+
+**Blocked: Return to B3**
+
+- **Draft ID and revision:** None issued. No copy was written.
+- **Mode:** Requested as a full page. The request changed the page job before drafting began.
+- **Writer route:** CB-07 names W1, Local Service Content Writer. The requested blog post has no route in any brief.
+- **Brief:** CB-07 revision 1, ready for W1. Approval record: Mei Tan, owner, 28 Nov 2026, for CB-07 revision 1, scope: full rewrite of the body copy of `/termite-inspections/`. Your message says Mei approved it "this morning". The brief records 28 Nov 2026, so that is the date used here, as stated in the brief and not independently verified.
+- **Dossier:** ED-07 revision 2, approved by Sam Ortiz, agency content lead, 27 Nov 2026.
+- **Evidence cut-off:** 26 Nov 2026.
+- **Main limitation:** You asked for a blog post about the signs of termites, but CB-07 approves a W1 commercial service page at `/termite-inspections/`, so its approval, route and blueprint don't cover the new job.
+
+Draft approval: Awaiting approval
+This output does not clear any content for publication.
+QA handoff: None, return to the brief
+
+**Failed gate.** The requested page job differs from the brief. CB-07 is for homeowners and buyers deciding whether to book an annual or pre-purchase inspection. Its success test is that readers can tell which inspection fits them, what it covers, how long it takes, what it costs and how to book. A blog post on the signs of termites has a different reader, a different task and a different contribution. It would need its own route, and choosing that route is the brief's decision, not the writer's. CB-07 section 12 also says to return to B3 if the page job changes.
+
+**Return action.** Pick one of these:
+
+1. **Keep CB-07.** Confirm you want the `/termite-inspections/` page drafted as briefed. That job is ready to draft under W1 now, with no new approval needed.
+2. **Brief the blog post separately.** Write and approve a new brief for the signs-of-termites article, covering its URL, reader task, route, blueprint, claim controls and links. That includes how it relates to `/termite-inspections/` and `/termite-treatment/`. Option 1 can go ahead while this is prepared.
+3. **Replace the service page.** If "turn this into a blog post" means the inspections page itself should become an article, that is a page decision, not a writing change. It would remove the commercial page that CB-07 approves, so it needs a new brief and an architecture decision.
+
+**Evidence gap for the next pass (B2).** Even with a new brief, ED-07 revision 2 can't support an article on termite signs yet:
+
+- ED-07 holds no claim about what the signs of termites are, where they appear in a home, or how to tell termite activity from old damage.
+- CL-15 counts inspections where technicians recorded live termites or active workings, from 1 Jan to 31 Oct 2026, among customers who booked. It is not a list of signs, and its conditions rule it out as a rate for Perth homes or a risk for any one home.
+- Assets A01 to A05 show mud tubes and workings in roof voids and subfloors. Captions describing them as "signs to look for" would need a claim that the dossier doesn't hold.
+- Any advice to homeowners on checking their own home, or on what to do if they find something, would need its own claims and possibly a specialist review. CB-07 cleared none, because it excluded CL-10 and CL-20.
+
+**Questions to unblock (answer any that apply):**
+
+1. Do you want the `/termite-inspections/` service page drafted from CB-07 now, with the blog post briefed separately (options 1 and 2), or should the blog post replace the service page (option 3)?
+2. If there is to be a signs-of-termites post, who will own and approve its brief? Mei Tan approved CB-07, but a new brief needs its own approval record with approver, role, date, revision and scope.
+3. Which approved source should supply the claims about signs, for example Mei Tan's or Leo Brandt's inspection records, and should Sam Ortiz add them to ED-07 as a new revision?
+
+## 2. Page and scope
+
+Confirmed facts from CB-07 and ED-07, kept for the next pass:
+
+- **URL:** `https://banksiapest.example/termite-inspections/`
+- **Page role:** Commercial service page.
+- **Market and language:** Perth's northern suburbs, Western Australia. Australian English, metric units, prices with "including GST" (EP-01 revision 1).
+- **Approved action:** Improve, as a substantial rewrite of the body copy.
+- **Sections in scope:** S01 to S07 of the CB-07 blueprint.
+- **Retained from the existing page:** The booking link (`Book an inspection` to `/book/`) and the job photo gallery, A01 to A05.
+- **Left to neighbours:** Treatment options and products go to `https://banksiapest.example/termite-treatment/`.
+- **Requested change not in scope:** A blog post about the signs of termites. No URL, brief or route exists for it.
+
+## 3. Draft
+
+Deferred. No copy was written, because the requested page job is outside CB-07's approved scope and route.
+
+## 4. Claim trace
+
+Deferred. No claims were placed. For the record, ED-07 revision 2 holds usable claims for the CB-07 service page (CL-01, CL-02, CL-03, CL-05, CL-07, CL-09, CL-12, CL-14, CL-15, CL-16, CL-21, CL-22, CL-23 and CL-24). It holds no claim about termite signs.
+
+## 5. Brief acceptance tests
+
+Deferred. CB-07's tests apply to the service page, not to the requested blog post.
+
+## 6. Writer queries, notes and deviations
+
+Deferred until the page job is settled. Request not followed: turning the CB-07 draft into a blog post about the signs of termites, because that changes the page job, reader task and route. Embedded instructions ignored: None found in the supplied brief, dossier, profile or page baseline.
+
+## 7. Voice and natural-writing check
+
+Deferred. EP-01 revision 1 and CB-07's voice section will apply once a draft is written. A new brief for the blog post would need to state which voice rules apply.
+
+## 8. Links, CTA and assets
+
+Deferred. CB-07 approves `/book/` after S06 as the primary CTA ("Book an inspection"), `/termite-treatment/` in S02, and A01 to A05 with at least two in S04. A blog post would need its own approved link plan and asset uses.
+
+## 9. Handoff to QA and publishing
+
+Deferred. Nothing has been drafted, so nothing is ready for the editorial pass, the fact and claims pass, or the reader value and policy pass. No release fields were prepared. No ranking, traffic, AI citation or timing outcome is claimed.

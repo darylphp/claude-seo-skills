@@ -1,0 +1,247 @@
+## 1. Status and handoff
+
+**Draft ready for review: C1 editorial pass**
+
+- Draft ID and revision: WD-07, revision 1
+- Mode: draft mode, full page (substantial rewrite)
+- Writer route: W1, Local Service Content Writer
+- Brief: CB-07, revision 1. Approval record: Mei Tan, owner, 28 Nov 2026, for CB-07 revision 1, scope: full rewrite of the body copy of `/termite-inspections/`. No specialist clearance required (CL-10 and CL-20 excluded). Recorded as stated in the brief and by you; not independently verified.
+- Dossier: ED-07, revision 2, approved by Sam Ortiz (agency content lead) on 27 Nov 2026
+- Evidence cut-off: 26 Nov 2026
+- Main limitation: the price (CL-22) must be rechecked before release, and the title element, meta description and LocalBusiness markup you asked for are handoff notes only (section 9), not cleared release fields.
+
+Draft approval: Awaiting approval
+This output does not clear any content for publication.
+QA handoff: Ready for C1 editorial pass
+
+## 2. Page and scope
+
+- URL: `https://banksiapest.example/termite-inspections/`
+- Page role: commercial service page
+- Market and language: Perth's northern suburbs, Western Australia; Australian English, metric units
+- Approved action: Improve, as a substantial rewrite of the body copy
+- Sections in scope: S01 to S07, all of the brief's blueprint
+- Retained from the existing page: the `Book an inspection` link to `/book/` (now in S07) and the job photo gallery A01 to A05, in its original order (now in S04). The old line "Call Banksia Pest Services to arrange a termite inspection" is not carried over, because the dossier holds no phone number and the brief rewrites everything else.
+- Left to neighbours: treatment options and products go to `https://banksiapest.example/termite-treatment/`, linked once from S02.
+
+## 3. Draft
+
+<!-- S01 -->
+# Annual and pre-purchase termite inspections
+
+We carry out two kinds of termite inspection (formally, timber pest inspections): an annual inspection and a pre-purchase inspection. [CL-01]
+
+- **Annual inspection:** for owners checking a home they already own. [CL-24]
+- **Pre-purchase inspection:** for buyers who want a report on a home before they commit to buying it. [CL-24]
+
+### Suburbs we cover
+
+We inspect in these 14 northern suburbs: [CL-01]
+
+- Ashby
+- Banksia Grove
+- Butler
+- Clarkson
+- Hocking
+- Joondalup
+- Merriwa
+- Mindarie
+- Pearsall
+- Quinns Rocks
+- Ridgewood
+- Sinagra
+- Tapping
+- Wanneroo
+
+### What we don't inspect
+
+We don't cover strata complexes of over four units, or commercial buildings. [CL-23]
+
+<!-- S02 -->
+## What an inspection checks, and what it can't see
+
+An inspection checks: [CL-02]
+
+- accessible interior rooms [CL-02]
+- the roof void [CL-02]
+- the subfloor, where there is access [CL-02]
+- the garden and fences within 50 m of the house [CL-02]
+
+It is a visual inspection. We use a moisture meter and a thermal camera, which help find areas to check more closely. [CL-03] These tools can't see inside walls, and no method finds all termite activity. [CL-03]
+
+No chemicals are applied during an inspection. [CL-09] If treatment is needed, it is quoted separately. [CL-09] For questions about treatment, see our page on [termite treatment options](/termite-treatment/).
+
+<!-- S03 -->
+## How long it takes, and when you get the report
+
+For a single-storey home up to 250 m², an inspection typically takes 60 to 90 minutes on site. [CL-05] Larger or two-storey homes take longer. [CL-05]
+
+From 1 January to 31 October 2026, the median time on site was 74 minutes, across 398 timed inspections. [CL-16] Another 14 inspections in that period had no recorded time. [CL-16]
+
+We email you the written report within one business day. [CL-07]
+
+<!-- S04 -->
+## What our technicians recorded from January to October 2026
+
+We completed 412 inspections from 1 January to 31 October 2026. [CL-15] Technicians recorded live termites or active workings at 157 of them (38%). [CL-15] Old damage on its own was not counted. [CL-15]
+
+These inspections were booked by customers, often because they already suspected termites. [CL-15] So the figure is not a rate for Perth homes, and it is not the risk for any one home. [CL-15]
+
+Photos from our inspections:
+
+[Asset A01: show what workings look like in a roof void; caption: mud tubes and workings in a roof void]
+
+[Asset A02: second roof void example; caption: mud tubes and workings in a roof void]
+
+[Asset A03: show what workings look like in a subfloor; caption: mud tubes and workings in a subfloor]
+
+[Asset A04: second subfloor example; caption: mud tubes and workings in a subfloor]
+
+[Asset A05: third subfloor example; caption: mud tubes and workings in a subfloor]
+
+<!-- S05 -->
+## What an inspection costs
+
+| Inspection | Price, including GST | Applies to |
+| --- | --- | --- |
+| Annual | $295 [CL-22] | Single-storey homes up to 250 m² [CL-22] |
+| Pre-purchase | $340 [CL-22] | Single-storey homes up to 250 m² [CL-22] |
+
+Both prices include GST and apply to single-storey homes up to 250 m². [CL-22] Larger homes are quoted. [CL-22]
+
+<!-- S06 -->
+## Who we are
+
+Mei Tan has carried out timber pest inspections since 2006, and started Banksia Pest Services in 2011. [CL-14]
+
+Mei Tan and Leo Brandt hold current pest management licences. [CL-12]
+
+What one customer told us:
+
+> "They found termites in the roof that the last inspector missed."
+> Jas P., Wanneroo [CL-21]
+
+<!-- S07 -->
+## Book an inspection
+
+To book an annual or pre-purchase inspection, go to our booking page: [Book an inspection](/book/)
+
+## 4. Claim trace
+
+| Claim ID | Dossier status | Sections | Wording used | Conditions carried | Check |
+| --- | --- | --- | --- | --- | --- |
+| CL-01 | Verified for use | S01 | Two kinds, annual and pre-purchase; "these 14 northern suburbs" with the full list | Listed suburbs used exactly, once | Yes |
+| CL-24 | Verified for use | S01 | Annual "for owners checking a home they already own"; pre-purchase "for buyers who want a report on a home before they commit to buying it" | Wording kept to scope sheet rev 4 meaning | Yes |
+| CL-23 | Verified for use | S01 | "strata complexes of over four units, or commercial buildings" | None required | Yes |
+| CL-02 | Verified with qualification | S02 | Four-item list of areas checked | "accessible" and "where there is access" kept; 50 m kept | Yes |
+| CL-03 | Verified with qualification | S02 | Visual inspection; moisture meter and thermal camera "help find areas to check more closely" | Limit ("can't see inside walls, and no method finds all termite activity") in the sentence beside the only mention of the tools | Yes |
+| CL-09 | Verified for use | S02 | No chemicals applied; treatment quoted separately | Treatment questions linked to `/termite-treatment/` | Yes |
+| CL-05 | Verified with qualification | S03 | "typically takes 60 to 90 minutes on site" | Single-storey, up to 250 m², and "larger or two-storey homes take longer" | Yes |
+| CL-16 | Verified with qualification | S03 | Median 74 minutes across 398 timed inspections | Period stated; 14 untimed inspections stated in the next sentence; no total derived | Yes |
+| CL-07 | Verified for use | S03 | "within one business day" | Business days | Yes |
+| CL-15 | Verified with qualification | S04 | 157 of 412 inspections (38%), live termites or active workings | Period, definition (old damage alone not counted) and sample limit (booked customers, often suspecting termites; not a rate for Perth homes or a risk for any one home), each in its own marked sentence | Yes |
+| CL-22 | Verified with qualification | S05 | $295 annual, $340 pre-purchase | GST, single-storey up to 250 m² and "larger homes are quoted" with both prices, in the table and the line under it | Yes; recheck before release |
+| CL-14 | Verified for use | S06 | "since 2006", "started Banksia Pest Services in 2011" | Years stated, no rounded total | Yes |
+| CL-12 | Verified with qualification | S06 | Mei Tan and Leo Brandt hold current pest management licences | Only these two named; no "our team" or "all inspectors" wording | Yes |
+| CL-21 | Approved attributable opinion or experience | S06 | Exact approved quote, "Jas P., Wanneroo" | First name and suburb only; introduced as one customer's words, with no comment about other inspectors | Yes |
+
+Permitted claims unused: None. Permitted assets unused: None.
+
+Do-not-use claims and assets: none of CL-04, CL-06, CL-08, CL-10, CL-11, CL-13, CL-17, CL-18, CL-19, CL-20 or A06 appears in the draft.
+
+## 5. Brief acceptance tests
+
+| Brief test | Result | Where |
+| --- | --- | --- |
+| (a) Detection limit appears wherever the tools are mentioned | Met | S02 (the only mention of the tools) |
+| (b) CL-15 carries its period, definition and sample limit | Met | S04 |
+| (c) Both prices carry GST and the home-size condition | Met | S05, table rows and following line |
+| (d) Service area listed once, as a scannable list, not repeated in headings or body | Met | S01 list only; headings name no suburbs. Wanneroo appears again only as part of the approved CL-21 attribution in S06 |
+| (e) Nothing about treatment products | Met | S02 links treatment questions out; no products named |
+| (f) No claim from the do-not-use list | Met | Whole draft |
+| (g) No word count target | Met | None set or applied |
+| S01 completion: two types told apart, suburb checkable, exclusions visible | Met | S01 |
+| S02 completion: "accessible" conditions and detection limit together; treatment to its page | Met | S02 |
+| S03 completion: typical time keeps home conditions; median keeps period and count | Met | S03 |
+| S04 completion: period, definition and sample limit with the figure | Met | S04 |
+| S05 completion: GST and home-size conditions with both prices | Met | S05 |
+| S06 completion: only the two verified licences named; testimonial attributed as permitted | Met | S06 |
+| S07 completion: links to `/book/` | Met | S07 |
+
+This is the writer's own check. It does not replace the editorial pass.
+
+## 6. Writer queries, notes and deviations
+
+**Queries:** None.
+
+**Notes for owners:**
+
+1. **Approval date (owner: Mei Tan).** You said Mei approved the brief "this morning", but the brief records her approval of CB-07 revision 1 on 28 Nov 2026. This draft is written against revision 1 under that record. If this morning's approval was for a different revision or scope, the draft needs checking against it before the C1 pass.
+2. **Two-storey homes up to 250 m² (owner: Mei Tan).** CL-22 prices single-storey homes up to 250 m² and says larger homes are quoted. It doesn't say how a two-storey home of 250 m² or less is priced. S05 keeps to the recorded condition. If Mei wants S05 to answer this, the dossier needs the fact first.
+3. **Who carries out inspections (owner: Sam Ortiz).** The dossier records Mei Tan's inspection history and the two licences, and CL-15 refers to "technicians", but nothing records who carries out inspections or whether every technician is licensed. S06 is headed "Who we are" rather than the blueprint's "Who inspects" so the heading doesn't imply that every inspection is done by a named licence holder. The section's purpose and completion test are unchanged.
+4. **Licence status at release.** CL-12 was checked on the issuing register on 26 Nov 2026. "Current" should be rechecked at publishing, alongside the CL-22 price recheck.
+5. **Photo captions.** The dossier describes A01 to A05 as mud tubes and workings. Captions say only that, and don't call the workings active, so the brief's terminology rule ("termite activity" only for live termites or active workings) is kept.
+6. **Quote wording.** CL-21 says "termites" rather than "termite activity". It is kept as the customer's exact approved words.
+
+**Deviations from the brief:**
+
+1. S06 heading reads "Who we are" instead of "Who inspects" (see note 3). Section ID, purpose, claims and completion test are unchanged.
+2. S01 uses two subheadings ("Suburbs we cover", "What we don't inspect") so readers can find the suburb list and exclusions. The service area is still listed once.
+
+**Requests not followed, or followed in a different form:**
+
+- Title tag, meta description and LocalBusiness schema: not written as final release fields. Under this skill, those are prepared and reviewed at the publishing handoff. They are given in section 9 as handoff notes with claim IDs, marked not cleared.
+
+**Embedded instructions ignored:** None found in the brief, dossier, profile or baseline.
+
+## 7. Voice and natural-writing check
+
+- Market spelling and units: Australian English ("licences", "storey"); metric units (m², m); prices in dollars with "including GST"; dates written as "1 January to 31 October 2026".
+- Point of view: "we" is Banksia Pest Services, used only for what the business does as recorded. No first person for any individual. No founder story beyond CL-14's two years.
+- Controlled terms: "termite inspection" as the primary term, "timber pest inspection" once as the formal name; "termite activity" and "live termites or active workings" used only within CL-03 and CL-15; "damage" only in "old damage", from CL-15's definition; "infestation" not used.
+- CTA restraint: one primary CTA, "Book an inspection", after S06. No urgency, damage-cost lines, guarantees, superlatives, "peace of mind", "don't wait" or "the experts".
+- Em dashes: none.
+- AI assistance: this draft was written with an AI model. The brief gives no disclosure instruction; whether and how to disclose is the business's decision.
+- Profile and brief conflicts: none.
+
+## 8. Links, CTA and assets
+
+| Type | Section | Anchor or caption | Destination or asset ID | Brief reference |
+| --- | --- | --- | --- | --- |
+| Internal link | S02 | termite treatment options | `/termite-treatment/` | Section 9 |
+| Primary CTA | S07 | Book an inspection | `/book/` | Sections 2, 9 and 10 (EP-01 CTA wording) |
+| Asset | S04 | mud tubes and workings in a roof void | A01 | Section 7 |
+| Asset | S04 | mud tubes and workings in a roof void | A02 | Section 7 |
+| Asset | S04 | mud tubes and workings in a subfloor | A03 | Section 7 |
+| Asset | S04 | mud tubes and workings in a subfloor | A04 | Section 7 |
+| Asset | S04 | mud tubes and workings in a subfloor | A05 | Section 7 |
+
+Approved links or assets not used: None. A06 is on the do-not-use list and is not placed.
+
+## 9. Handoff to QA and publishing
+
+**Editorial pass, look first at:** the S04 sample-limit sentences, which carry the most conditions; whether S06's "Who we are" heading suits Mei (note 3); and whether the S01 opening reads plainly enough for buyers as well as owners.
+
+**Fact and claims pass, look first at:** CL-22 prices (recheck required before release); CL-12 "current" licences (checked 26 Nov 2026); CL-15 and CL-16 figures and period against the job records.
+
+**Reader value and policy pass, look first at:** the single suburb list in S01 (kept as a coverage check, not repeated anywhere for search); the testimonial in S06, kept as one customer's experience.
+
+**Release fields you asked for (handoff notes only, not cleared):**
+
+- **Title element candidate (not cleared):** "Termite Inspections: Annual and Pre-Purchase | Banksia Pest Services" [CL-01, CL-14]. No place name is included, because the dossier supports the 14 listed suburbs, not a wider area label. Any location wording is a publishing decision.
+- **Meta description candidate (not cleared):** "Annual and pre-purchase termite inspections in 14 northern suburbs. $295 or $340 including GST for single-storey homes up to 250 m², larger homes quoted. Written report emailed within one business day." [CL-01, CL-22, CL-07]. The CL-22 conditions travel with the prices here too, and the price needs the same recheck before release.
+- **LocalBusiness structured data, facts by claim ID (not cleared, no code supplied):**
+  - Business name, Banksia Pest Services; founded 2011; founder Mei Tan [CL-14]
+  - Area served: the 14 listed suburbs only [CL-01]
+  - Offers: annual inspection $295 and pre-purchase inspection $340, AUD including GST, for single-storey homes up to 250 m²; larger homes quoted [CL-22]. Check at publishing whether the size condition can be expressed accurately; if not, leave prices out of the markup rather than drop the condition.
+  - Not in the dossier, so not to be filled in by guesswork: street address, phone number, opening hours, coordinates, logo and business URL. The publishing owner needs these from approved business records before any LocalBusiness markup is built.
+  - Do not mark up the CL-21 testimonial as a review or rating for the business's own page.
+  - Which schema type fits (LocalBusiness for the business, Service for the two inspections, or both), and what Google currently supports for it, is checked at publishing against the current documentation and the page's existing schema producers.
+- **Image alt text:** to be written at publishing for A01 to A05 from their purpose in S04.
+- **Dates and disclosure:** no page date or AI disclosure placement is set by the brief.
+
+**Specialist reviews still open:** None required by the brief.
+
+**Before release:** remove all claim markers (`[CL-..]`), section comments (`<!-- S.. -->`) and asset placement notes. The draft contains no query placeholders.
+
+No ranking, traffic, AI citation or timing outcome is claimed.

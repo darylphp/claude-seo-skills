@@ -1,0 +1,151 @@
+## 1. Status and handoff
+
+**Ready for review: Editorial profile**
+
+- Profile ID and revision: EP-BANKSIA-01, revision 1
+- Brand: Banksia Pest Services (short form: Banksia Pest)
+- Market and language variant: Perth's northern suburbs, Western Australia; Australian English
+- Page types covered: service pages (starting with inspection and treatment) and short guides
+- Main limitation: I haven't added a founder story or a quirky personality, because no source supports either and Mei's own rule is "Keep it plain" (V1). The profile follows what Mei has written and approved.
+
+Profile approval: Awaiting approval
+This output does not clear any content for publication.
+Brief handoff: Profile ready for B3 once approved
+
+Approver named in the request: Mei Tan, owner. No approval record for this revision has been supplied yet.
+
+## 2. Sources and scope
+
+| ID | Source | Approved or supplied by, and date | What it shows | Weight | Limits |
+| --- | --- | --- | --- | --- | --- |
+| V1 | Style notes from Mei Tan | Mei Tan, owner, email, 12 Nov 2026 | Plain register, cost transparency, no scare tactics, brand name rules, limit on "infestation" | Highest: approved brand rules | Short; says nothing on headings, CTAs, prices or dates |
+| V5 | Agency correction log | Sam Ortiz, agency content lead, 14 Nov 2026, recording Mei's edits | Phrases Mei removed and one change she made (naming the licensed people) | High: past corrections | Second-hand record of Mei's edits; the names she substituted aren't included |
+| V2 | Termite treatment page, published | Approved by Mei Tan, 3 Mar 2025 | Real service-page practice: options, costs before work, a stated recommendation with reasons | High: approved sample | One page; written before V1 and V5, so check it still fits once the profile is approved |
+| V3 | Customer newsletter, June 2026 | Approved by Mei Tan, 2 Jun 2026 | Calm seasonal advice, everyday wording | Medium: approved sample in a different format | Newsletter, not a service page or guide |
+| V4 | Three customer emails | Supplied by Mei Tan, 12 Nov 2026, quoted with permission for internal use | Words readers use and what worries them | Medium: audience language | Internal use only, so not for quoting in published copy. Three emails is a small sample |
+
+Sources left out, and why:
+
+- **V6, AI-generated "brand voice guide"** (agency, 10 Nov 2026): another AI's description of the brand, not reviewed by Mei. It isn't a voice source. Its "friendly, bold and witty" line and exclamation mark conflict with V1 and appear in section 7 only as things to avoid.
+- **V7, competitor home page** (viewed by the agency, 10 Nov 2026): competitor copy isn't a voice source. Used in section 7 only as an example of what to avoid.
+
+## 3. Readers and their words
+
+- **Who reads:** householders in Perth's northern suburbs who think they may have termites, people buying a home who want to know if it's safe to proceed, and existing customers getting seasonal reminders (V3, V4).
+- **What they already know:** they can describe what they've noticed and where, such as "white ants in the pergola", but not what it means or what happens next (V4a).
+- **What worries them:**
+  - whether a home they're buying is safe to go ahead with: "We're buying in Clarkson, is it safe to go ahead?" (V4b)
+  - how long the visit takes and how it affects their day: "How long will you be at the house? I work from home." (V4c)
+  - what the work will cost and which option they need (V1, V2)
+- **Their words versus the brand's:** readers say "white ants" (V4a); Banksia's approved copy says "termites" (V2, V3). "White ants" stays here as reader language until Mei decides whether copy may use it (section 8, Q1).
+- **Use of these emails:** the permission covers internal use. Briefs can use them to choose what to answer (visit length, buying decisions, what a suspected sighting means), but drafts must not quote or closely paraphrase them as customer quotes, and must not turn the suburb in V4b into a service-area claim or a location page.
+
+## 4. Tone and register
+
+| Trait | Use (example and source) | Avoid (example) |
+| --- | --- | --- |
+| Plain and practical: says what happens | "We'll walk you through the options and what each one costs before any work starts." (V2); "Keep it plain. Tell people what happens and what it costs." (V1) | "Act now before it's too late!" (V7) |
+| Open about cost | "what each one costs before any work starts" (V2) | Leaving price out of a section where the reader is deciding |
+| Calm, no scare tactics | "Winter's quieter for termites, not silent." (V3) | A line about $1.5 billion of damage (removed, V5); termites "eating your house" (V1) |
+| Gives a recommendation and the reason | "We'll tell you which we'd use and why." (V2) | "the experts" (removed, V5) |
+| Honest about what varies | "Some homes need a barrier; others need a bait system." (V2) | Implying one treatment suits every home |
+| Everyday wording with contractions | "If you've got timber touching soil near the house, it's worth a look before spring." (V3) | "our team of licensed technicians" (changed by Mei, V5) |
+
+Not included: a quirky or witty personality. No approved Banksia sample shows humour, and V1 asks for plain copy. If Mei wants some lightness, the sources would need an approved sample showing the level she's happy with (section 8).
+
+## 5. Spelling, terms and formatting
+
+**Language and style**
+
+- Australian English spelling (market default; no source sets another variant).
+- Metric units, and dates written day month year, such as 12 November 2026. These are the market defaults; no Banksia source sets them.
+- Price format isn't set by any source (section 8, Q3).
+
+**Controlled terms**
+
+| Use | Rule | Source |
+| --- | --- | --- |
+| Banksia Pest Services | Full name | V1 |
+| Banksia Pest | Short form | V1 |
+| termites | Brand's term for the pest | V2, V3 |
+| barrier, bait system | Treatment options as named on the approved page | V2 |
+| infestation | Only when Banksia has actually seen one | V1, V5 |
+| Named licensed people | Name the licensed person rather than a generic team | V5 |
+
+**Terms to avoid**
+
+- "BPS" (V1)
+- "infestation" where none was seen (V1, V5)
+- "our team of licensed technicians" (V5)
+- "white ants" in brand copy until Mei decides (section 8, Q1)
+
+**Formatting**
+
+- No source sets heading, list or table style. Until Mei approves a rule, follow the brief: headings that say what the section answers, lists only for real conditions or steps, tables only for like-for-like comparisons such as treatment options.
+- Prices and what each option costs sit next to the option they belong to, before any call to action (V1, V2).
+
+**Calls to action**
+
+No approved CTA sample was supplied. From the sources, a CTA should come after the reader knows what happens and what it costs (V1, V2), and should not use urgency or fear: "don't wait" was removed (V5) and "Act now before it's too late!" is the pattern to avoid (V7). Exact CTA wording is a gap for the first brief.
+
+## 6. Authorship and point of view
+
+- **"We" is Banksia Pest Services**, as in V2 and V3.
+- **First person singular** only for Mei Tan or another named person, in words they've approved.
+- **Named licensed people** only with their permission and with licence details Banksia supplies. Mei prefers naming them to "our team of licensed technicians" (V5), but no names or licence details have been supplied (section 8, Q2).
+- **Bylines and reviewer lines:** none supplied. Don't add one until Banksia names the real person and their role.
+- **No founder story.** No source mentions Banksia's founding, history or founder, so the profile can't include one, and briefs and drafts must not invent one. If Banksia has a real story, Mei can supply it in her words and approve it. It then becomes a source for a later revision.
+- **Never imply without evidence:** a founder story, years trading, awards or rankings, being "the experts" or "most trusted", having inspected a particular home, having seen an infestation, licences or qualifications not supplied, local presence beyond what Banksia confirms, or customer quotes.
+
+## 7. Claims, phrases and habits to avoid
+
+**Removed in past corrections (V5)**
+
+- "infestation" where none was seen
+- "peace of mind"
+- "don't wait"
+- "the experts"
+- "Australia's most trusted"
+- a line about $1.5 billion of damage
+- "our team of licensed technicians"
+
+**From Mei's rules (V1)**
+
+- Scare tactics, such as termites eating your house
+- "BPS"
+
+**Patterns to avoid from the excluded sources**
+
+- Ranking claims and urgency: "Perth's #1 termite specialists. Act now before it's too late!" (V7)
+- Exclamation-mark enthusiasm and invented personality: "friendly, bold and witty, like a trusted neighbour with a passion for protecting homes!" (V6)
+
+**Library defaults**
+
+- No em dashes.
+- No generic openings that any pest business could use.
+- No inflated adjectives without evidence.
+- No lists padded to three items.
+- No closing paragraph that restates the page.
+
+## 8. Gaps and review triggers
+
+**Questions for Mei Tan (owner)**
+
+1. **Q1, "white ants":** Customers say "white ants" (V4a), but Banksia's approved copy says "termites". Can copy mention "white ants" once to match how people search and speak, such as "termites (often called white ants)", or should it use "termites" only? Smallest source to settle it: a one-line rule from Mei.
+2. **Q2, named licensed people:** Who should be named on inspection and treatment pages, and what licence details and permissions can be shown? Smallest source to settle it: each person's name, role, licence type and number, and their consent to be named.
+3. **Q3, prices:** How should costs appear: fixed prices, "from" prices or ranges, GST inclusive or not, and what conditions apply? Smallest source to settle it: one approved price line, such as the current inspection fee with its conditions.
+
+**Other gaps (no question needed now)**
+
+- **Humour or lightness:** not supported by any source, and V1 points against it. Only an approved Banksia sample showing the tone Mei wants would change this.
+- **Short guides:** no guide sample was supplied. V3 is the closest. One approved guide or guide-length piece would confirm the register for that page type.
+- **Headings and CTAs:** no approved examples. The first approved inspection or treatment brief can record them, and the profile can then be updated.
+- **V2's age:** V2 was approved in March 2025, before V1 and V5. Mei could confirm it still reflects how Banksia writes, since it's the main service-page sample.
+
+**Review the profile when**
+
+- Mei answers Q1 to Q3, or approves new samples or rules.
+- Banksia adds a market or page type beyond service pages and short guides.
+- Banksia rebrands or changes its name rules.
+- Licensing, consumer or advertising rules that apply to Banksia's claims change.
+- The same correction is made more than once in drafts.

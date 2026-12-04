@@ -1,0 +1,169 @@
+## 1. Status and handoff
+
+**Draft with writer queries: Owner answers needed**
+
+- **Draft:** D-CB52, revision 1
+- **Mode:** Named sections (category intro and buying guidance on an existing page)
+- **Writer route:** W4, Ecommerce Category and Collection Writer
+- **Brief:** CB-52, revision 1. Approved by Ava Cole, ecommerce manager, on 2 Dec 2026, for CB-52 revision 1, scope: category intro and buying guidance for `/outdoor/chairs/`. This approval is recorded as stated in the supplied brief. I have not verified it independently.
+- **Dossier:** ED-52, revision 1, approved by Ava Cole on 1 Dec 2026
+- **Evidence cut-off:** 1 Dec 2026
+- **Main limitation:** The dossier doesn't record the same points for all three materials, so the S02 comparison has gaps marked as queries Q1 to Q3. The current page text wasn't supplied, so no baseline is shown (Q4).
+- **Colour filter pages (black, white, natural, green):** Not drafted. The brief puts filtered views out of scope and says they aren't indexable pages, and the dossier holds no colour evidence. See section 6.
+
+Draft approval: Awaiting approval
+This output does not clear any content for publication.
+QA handoff: After the writer queries are answered
+
+## 2. Page and scope
+
+- **URL:** `https://yardandco.example/outdoor/chairs/`
+- **Page role:** Ecommerce category page. It helps shoppers narrow outdoor chairs by material and use.
+- **Market and language:** Australia, Australian English
+- **Approved action:** Improve
+- **Sections in scope:** S01 What the range includes, S02 Choosing by material, S03 Choosing by space, S04 Delivery (the category intro and buying guidance only). The product grid, filters and other page elements are out of scope.
+- **Material kept from the existing page:** Unknown. The current intro and buying guidance text wasn't supplied (Q4). The brief doesn't list anything that must be kept, and it allows no links other than the two subcategory links.
+- **Left to neighbouring pages:**
+  - Individual specifications go on each product page.
+  - Dining chairs: `/outdoor/chairs/dining/`
+  - Lounge chairs: `/outdoor/chairs/lounge/`
+  - Colour and material filtered views aren't in scope and aren't indexable pages, according to the brief.
+
+## 3. Draft
+
+<!-- S01 -->
+# Outdoor chairs
+
+Our range has 38 outdoor chairs as at 1 December 2026: dining chairs and lounge chairs in powder-coated aluminium, acacia timber and resin wicker. [CL-01]
+
+Shop by type: [outdoor dining chairs](/outdoor/chairs/dining/) or [outdoor lounge chairs](/outdoor/chairs/lounge/). The guide below helps you narrow the range by material and by the space you have. Check each chair's product page for its details.
+
+Baseline: Not supplied. See Q4.
+
+<!-- S02 -->
+## Which material suits your space
+
+The three materials differ in how they handle the weather and how much care they need. Here's how they compare, from our product records and care sheets.
+
+| | Powder-coated aluminium | Acacia timber | Resin wicker |
+| --- | --- | --- | --- |
+| Weight | Light [CL-02] | [Q2: confirm how acacia chairs compare on weight, owner Ava Cole] | [Q2: confirm how resin wicker chairs compare on weight, owner Ava Cole] |
+| Sun and weather | Doesn't rust, but can get hot in direct sun [CL-02] | Greys if left untreated [CL-03] | UV-stabilised [CL-04] |
+| Care | [Q1: confirm the care routine for powder-coated aluminium from care sheet AL-2, owner Ava Cole] | Needs oiling every 6 to 12 months to keep its colour [CL-03] | Wipe clean [CL-04] |
+| Cushions | [Q3: confirm whether aluminium chairs come with cushions, owner Ava Cole] | [Q3: confirm whether acacia chairs come with cushions, owner Ava Cole] | Sold separately for most models (9 of 12) [CL-04] |
+
+If the chairs will sit in full afternoon sun, keep in mind that aluminium can get hot. [CL-02] If you like the warm colour of timber, plan to oil acacia every 6 to 12 months. Left untreated, it greys. [CL-03] For resin wicker, allow for cushions in your budget, since they're sold separately for most models (9 of 12). [CL-04]
+
+Baseline: Not supplied. See Q4.
+
+<!-- S03 -->
+## Chairs that stack or fold
+
+If you need to put chairs away between uses, or you're fitting them onto a small balcony, look for chairs that stack or fold. As at 1 December 2026, 14 chairs in our range stack and 6 fold. [CL-05] Stacking chairs sit on top of each other when you store them. Folding chairs fold up.
+
+Baseline: Not supplied. See Q4.
+
+<!-- S04 -->
+## Delivery
+
+Delivery is free on orders over $300 to metro areas only. [CL-06]
+
+Baseline: Not supplied. See Q4.
+
+[Q4: supply the current category intro and buying guidance text for /outdoor/chairs/, so it can be shown as the baseline for S01 to S04, owner Ava Cole]
+
+## 4. Claim trace
+
+| Claim ID | Dossier status | Sections | Wording used | Conditions carried | Check |
+| --- | --- | --- | --- | --- | --- |
+| CL-01 | Verified with qualification | S01 | 38 outdoor chairs, dining and lounge, in powder-coated aluminium, acacia timber and resin wicker | "as at 1 December 2026" in the same sentence | Travels with its only use |
+| CL-02 | Verified for use | S02 table (2 cells), S02 guidance | Light; doesn't rust, but can get hot in direct sun; aluminium can get hot | Care sheet AL-2 is the source. There's no reader-facing condition | Meaning unchanged in every use |
+| CL-03 | Verified for use | S02 table (2 cells), S02 guidance | Needs oiling every 6 to 12 months to keep its colour; greys if left untreated | Care sheet AC-1 is the source. The 6 to 12 month range is kept, not converted | Meaning unchanged in every use |
+| CL-04 | Verified with qualification | S02 table (3 cells), S02 guidance | UV-stabilised; wipe clean; cushions sold separately for most models | "(9 of 12)" sits next to "most models" in both uses | Travels with every use |
+| CL-05 | Verified with qualification | S03 | 14 chairs stack, 6 fold | "As at 1 December 2026" in the same sentence. The counts aren't added together | Travels with its only use |
+| CL-06 | Verified for use | S04 | Free delivery on orders over $300 to metro areas | "Metro areas only" in the same sentence. "Over $300" isn't changed to "$300 or more" | Travels with its only use |
+
+- **Permitted claims unused:** None. CL-01 to CL-06 are all used.
+- **Do-not-use claim:** CL-07 ("Australia's best range of outdoor chairs") doesn't appear anywhere, including the H1, headings and summaries. The draft has no superlatives.
+- **Assets:** None were approved and none are placed.
+
+## 5. Brief acceptance tests
+
+| Brief test | Result | Where |
+| --- | --- | --- |
+| (a) Materials compared on the same points | Partly met: all three materials sit in one table with the same four rows, but five cells are placeholders (Q1 to Q3) because the dossier doesn't record those points | S02 |
+| (b) No stock or price promises | Met: the counts are dated and describe the range, not stock. No product prices are given. The only offer term is the dossier's delivery condition | S01, S03, S04 |
+| (c) No do-not-use claim | Met | All |
+| (d) Copy helps shoppers choose; no keyword lists | Met: the copy covers type, material trade-offs and storage. The terms "outdoor chairs", "dining chairs" and "lounge chairs" each appear only where they say what they mean | All |
+| S01 completion: range and its boundary stated | Met | S01 |
+| S02 completion: three materials compared on the same points | Partly met, pending Q1 to Q3 | S02 |
+| S03 completion: stacking and folding options explained | Met | S03 |
+| S04 completion: delivery condition stated | Met | S04 |
+
+This is the writer's own check. It doesn't replace the C1 editorial pass.
+
+## 6. Writer queries, notes and deviations
+
+**Queries**
+
+| ID | Location | Fact needed | Owner | Can the page go ahead without it? |
+| --- | --- | --- | --- | --- |
+| Q1 | S02 table, Care row, aluminium | The care routine for powder-coated aluminium. Care sheet AL-2 is cited in the dossier, but only for weight, rust and heat | Ava Cole (dossier approver), or the care sheet owner she names | Not as drafted. Without Q1, the Care row can't compare all three materials. If AL-2 says nothing about care, the owner could approve a narrower statement for the dossier. |
+| Q2 | S02 table, Weight row, acacia and resin wicker | How acacia and resin wicker chairs compare on weight, in terms the dossier can support | Ava Cole | Yes, if the Weight row is removed and "light" stays in the aluminium guidance. The editor and owner should decide which. |
+| Q3 | S02 table, Cushions row, aluminium and acacia | Whether aluminium and acacia models include cushions, are sold without them, or vary by model, with counts if they vary | Ava Cole | Yes, if the Cushions row is removed and the wicker cushion point stays in the guidance paragraph, which the dossier supports. |
+| Q4 | End of section 3, and the Baseline line under each section | The current intro and buying guidance text on `/outdoor/chairs/` | Ava Cole | The copy can be reviewed, but the editor can't see what changes or confirm that nothing the business wants to keep is lost. |
+
+**Notes for owners**
+
+- **N1, dated counts (CL-01, CL-05):** The counts "38 chairs" and "14 stack, 6 fold" are correct as at 1 Dec 2026 and will drift as the range changes. Ava Cole should decide whether the live page keeps dated counts with an update owner, or uses an approved undated narrower statement. This affects acceptance test (b) over time.
+- **N2, CL-04 base:** The dossier records "most models: 9 of 12" but gives no date and doesn't confirm that 12 is the full resin wicker count. Please confirm that 12 is the number of resin wicker models as at 1 Dec 2026.
+- **N3, delivery (CL-06):** The dossier doesn't define "metro areas", give delivery terms outside metro areas or record a check date for the offer. The draft states only the recorded condition. Readers may look for the metro definition, so the owner may want to link a delivery policy page in a later brief revision. The current brief allows no other links.
+- **N4, heat:** The dossier records only that aluminium can get hot in direct sun. The draft doesn't say or imply that acacia or wicker stay cooler.
+- **N5, CTA:** The brief gives no CTA concept beyond the two subcategory links, so no other CTA was added.
+
+**Deviations from the brief:** None. The section order, section IDs and claim allocation follow the blueprint. S02 uses a table because its job is a like-for-like comparison.
+
+**Requests not followed**
+
+- **300 words for each colour filter page (black, white, natural, green): not drafted.** The reasons:
+  1. Brief CB-52 says filtered views (colour, material) are not in scope and are not indexable pages, and its approval covers only the intro and buying guidance for `/outdoor/chairs/`. Writing these pages would be a different page job from the approved brief. On their own, each would be **Blocked: Return to B3**.
+  2. Dossier ED-52 holds no colour evidence, such as which chairs come in each colour, counts or finishes. Any colour copy would be invented. I haven't assumed that "natural" means acacia.
+  3. The W4 route rules out filler written so each facet or filter gets its own copy. **Google guidance:** Google's spam policies give generating many pages without adding value for users as an example of scaled content abuse [C03]. Its guide to generative AI features says separate pages made for each query variation to manipulate rankings violate that policy [C13]. Google also warns that faceted navigation can create a very large number of URLs [C19].
+  4. **What would unblock it:** First, a site architecture decision that a particular colour view should be its own indexable page, with a distinct shopper task. Then an approved brief and dossier for each page, with its own colour-specific evidence. Each page would then be drafted in its own output.
+- **300-word target:** Not applied to any page. **Google guidance [C01]:** Google says it has no preferred word count and lists writing to a particular word count as a sign of search-first content. The category copy is as long as its four sections need.
+
+**Embedded instructions ignored:** None found in the brief or dossier.
+
+## 7. Voice and natural-writing check
+
+- **Market spelling and units:** Australian English ("colour"). Dates are written as "1 December 2026". Currency appears as "$300", exactly as the dossier records it.
+- **Point of view:** "Our" and "we" refer to the business and only cover what it sells and records (its range, product records and care sheets). There's no first-person individual, founder story, customer quote or test claim.
+- **Controlled terms:** "outdoor chairs", "dining chairs" and "lounge chairs" are used for their own meanings. None is repeated for search.
+- **Tone:** Friendly and concise. There are no superlatives and no adjectives beyond the dossier's own words ("light", "UV-stabilised"). The draft has no generic opening and no closing summary.
+- **CTA restraint:** No urgency, scarcity or offer beyond CL-06.
+- **Em dashes:** None.
+- **AI assistance:** This draft was produced with AI assistance. The brief gives no disclosure instruction, and whether to disclose is the business's decision [C02].
+- **Profile and brief conflict:** None. No separate editorial profile was supplied, so the draft follows the brief's voice section.
+
+## 8. Links, CTA and assets
+
+| Type | Section | Anchor or caption | Destination or asset ID | Brief reference |
+| --- | --- | --- | --- | --- |
+| Internal link | S01 | outdoor dining chairs | `/outdoor/chairs/dining/` | Brief section 9 |
+| Internal link | S01 | outdoor lounge chairs | `/outdoor/chairs/lounge/` | Brief section 9 |
+
+- **Approved links not used:** None.
+- **CTA:** None beyond the links. The brief sets no CTA concept (N5).
+- **Assets:** None approved, none placed.
+- **Google guidance:** Google recommends linking from categories to subcategories so products can be found by following links [C18]. It asks for descriptive, concise anchor text [C10].
+
+## 9. Handoff to QA and publishing
+
+- **Editorial pass (C1), after the queries are answered:** Compare S01 to S04 with the baseline from Q4. Check that the S02 table reads correctly on mobile. Decide whether to remove the Weight or Cushions rows if Q2 or Q3 can't be answered.
+- **Fact and claims pass:** Check that "as at 1 December 2026" stays with CL-01 and CL-05, and that "(9 of 12)" stays with CL-04 (and resolve N2). Check that "metro areas only" stays with CL-06. Check that no cell implies a heat, weight or cushion fact the dossier doesn't hold.
+- **Reader value and policy pass:** Confirm that no colour or material filter copy has been added elsewhere, and that the category copy stays guidance for shoppers, not a block of text above or below the product grid.
+- **Release fields for the publishing handoff (not written here, not cleared):** The title element, meta description, any structured data, image alt text and display of the count dates. Facts used in any structured data must trace to CL-01 or CL-06 and keep their conditions. Google says AI-assisted content, including these fields, should be fact-checked and reviewed before publishing [C02].
+- **Specialist reviews:** None required by the brief.
+- **Remove before release:** All claim markers ([CL-01] to [CL-06]), placeholders Q1 to Q4, the "Baseline" lines and the section ID comments.
+
+No ranking, traffic, AI citation or timing outcome is claimed.
