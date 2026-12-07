@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Keep now means nothing on the page changes. A page that needs boundaries or new links because it shares a topic is Differentiate (`references/page-roles-and-mapping.md`).
+- Location and service-area sets hand the Business Profile and service-area settings question to local SEO (`references/page-gates.md`).
+- Requests for regional or language copies get an explanation of when separate URLs help, with hreflang [G10, G16] (`references/overlap-and-consolidation.md`).
+- Question rule: each question asks for one thing (`SKILL.md`, `references/scope-and-modes.md`).
+- Recorded direct-file runs of all 24 behaviour cases (7 Dec 2026).
+
 ## v0.1.0
 
 Unreleased first draft, 27 Nov 2026:

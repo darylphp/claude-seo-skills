@@ -20,9 +20,9 @@ Give each task, URL or candidate exactly one decision.
 
 | Decision | Use when | What it hands on |
 | --- | --- | --- |
-| Keep | The existing URL already serves the task, or the evidence is too thin to justify change | Nothing, or a provisional keep with the next check |
+| Keep | The existing URL already serves the task and nothing on it needs to change, or the evidence is too thin to justify change | Nothing, or a provisional keep with the next check. If the page needs boundary statements or new link routes because a related page shares its topic, the decision is Differentiate, not Keep |
 | Improve | The right URL exists but does not yet complete the task | An improvement scope for the content steps |
-| Differentiate | Two related pages serve different tasks but their boundary is blurred | Boundary statements and cross-links for each page |
+| Differentiate | Two related pages serve different tasks on the same topic, or their boundary is blurred. Use it whenever the overlap rules call for keeping both and differentiating, even if each page already works | Boundary statements and cross-links for each page |
 | Consolidate | Pages are materially substitutable and one destination can keep their useful content and functions | A consolidation record, and the technical work to the developer |
 | Create | A new URL passed all five gates, or passed with named conditions | The page record for the content steps |
 | Research first | The task, intent or business fit is unclear | A bounded research question |

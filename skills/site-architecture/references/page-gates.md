@@ -22,7 +22,7 @@ Missing evidence never justifies inventing it. A failed creation gate is not an 
 
 ## 2. The set gate for templated pages
 
-Apply it to any proposed set of location, service-area, category, directory or data-driven pages that share a template. Keep the five gates for each member, and inspect the whole pattern and its data.
+Apply it to any proposed set of location, service-area, category, directory or data-driven pages that share a template. Keep the five gates for each member, and inspect the whole pattern and its data. For a location or service-area set, hand the Business Profile and service-area settings question to local SEO in the handoff section.
 
 | Gate | Required evidence |
 | --- | --- |

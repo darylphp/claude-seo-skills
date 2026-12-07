@@ -28,7 +28,7 @@ Do not choose the destination on traffic, word count or a tool score alone.
 | Same topic, different task | Keep both and Differentiate: state each boundary and add contextual cross-links where they help the reader |
 | Materially substitutable pages | Consolidate when one destination can keep the useful content and business functions, supported by URL-level evidence and a controlled plan |
 | Technical duplicates (the same content at several URLs) | Canonicalisation or redirects chosen by the technical work. Never use a canonical tag to combine distinct topics |
-| Local or language variants | Keep justified market functions. Investigate near-duplicate doorway patterns without assuming every local or translated page is redundant [G4, G10] |
+| Local or language variants | Keep justified market functions. Investigate near-duplicate doorway patterns without assuming every local or translated page is redundant [G4, G10]. When asked for regional or language copies, say when separate URLs help: a real language or market difference, with each localised version listing itself and the others through hreflang [G10, G16] |
 | Insufficient evidence | Keep provisionally, name the next check that would separate the explanations, and record lower confidence. Do not invent conversions, link value or a cause |
 
 **Google guidance [G5]:** canonical tags are for duplicate or very similar pages. A redirect and a `rel="canonical"` are both strong signals, and Google may still choose its own canonical. Google does not recommend noindex to stop a page being chosen as canonical within one site, because noindex blocks the page from Search entirely, and robots.txt should not be used for canonicalisation. Linking consistently to the preferred URL helps.

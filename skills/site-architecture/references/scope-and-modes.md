@@ -40,7 +40,7 @@ A research pack's "candidate role" is a lead for the planning decision, not a de
 
 ## 4. Questions and blocking
 
-Ask at most three focused questions per attempt, and only when the answer would change a decision. Prefer questions about the business and the site over questions the evidence can answer.
+Ask at most three focused questions per attempt, and only when the answer would change a decision. Count every separate thing you ask for as one question: "Which site, and which pages?" is two. If more than three things are missing, ask the three that would change the decision most and name the rest as missing without asking for them. Prefer questions about the business and the site over questions the evidence can answer.
 
 | Status | Condition | What unblocks it |
 | --- | --- | --- |
